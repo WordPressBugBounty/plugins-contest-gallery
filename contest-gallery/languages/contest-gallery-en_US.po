@@ -3225,3 +3225,11 @@ msgstr "Sandbox checkout is available only to administrators or through a valid 
 #: functions/ecommerce/general/cg-ecommerce-free-translations.php
 msgid "Available in test mode. Live purchases require PRO."
 msgstr "Available in test mode. Live purchases require PRO."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr "This batch is too large. Please upload fewer photos at once."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr "The connection failed. Please check the gallery before uploading again."

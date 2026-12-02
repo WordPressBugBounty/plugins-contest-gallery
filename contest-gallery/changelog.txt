@@ -1,5 +1,13 @@
 Contest Gallery
 
+= 34.0.6 =
+* NEW: Japanese translations for the front end.
+* FIXED: Gallery cards show the titles and description configured for each shortcode.
+* FIXED: Full Window thumbnails respect the rating visibility setting in no-voting galleries.
+* FIXED: Only saved entries count toward the upload limit.
+* IMPROVED: Bulk uploads check the total file size before sending. Upload limit and connection messages can be translated, and limit notices can be dismissed.
+* SECURITY: Security hardening.
+
 = 34.0.5 =
 * NEW: Offer products at a reduced price with the regular price shown alongside.
 * NEW: Offer products for free. Orders with a zero total, including shipping, can be completed without a payment provider.

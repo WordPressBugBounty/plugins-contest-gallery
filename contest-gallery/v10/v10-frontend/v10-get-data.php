@@ -200,18 +200,17 @@ $isUserGallery = false;
 $isOnlyGalleryNoVoting = false;
 $isOnlyGalleryWinner = false;
 $isOnlyGalleryEcommerce = false;
-$isEcommerceTest = false;
 $isOnlyUploadForm = false;// since 27.0.0 is always is only upload form, from 20.0.0 till 27.0.0 it was contact form
 $isOnlyContactForm = false;
 $WpPageShortCodeType = 'WpPage';
 $WpPageParentShortCodeType = 'WpPageParent';
 $cg_gallery_shortcode_type = 'cg_gallery';
 $hasWpPageParent = false;
-$isEcommerceTest = false;
+$cgFrontendPassthroughQueryArgs = cg1l_get_frontend_passthrough_query_args([
+    'is_ecommerce_test' => !empty($atts['test'])
+]);
+$isEcommerceTest = !empty($cgFrontendPassthroughQueryArgs['test']);
 $ecommerceFilesData = '';
-if((!empty($_GET['test'])) || (!empty($atts) && !empty($atts['test']))){
-	$isEcommerceTest = true;
-}
 
 if(empty($hasUploadSell)){
     $hasUploadSell = false;// so is set for sure
@@ -290,9 +289,6 @@ if($shortcode_name == 'cg_gallery'){
     $WpPageShortCodeType = 'WpPageEcommerce';
     $WpPageParentShortCodeType = 'WpPageParentEcommerce';
     $cg_gallery_shortcode_type = 'cg_gallery_ecommerce';
-    if(!empty($_GET['test']) && $_GET['test']=='true'){
-        $isEcommerceTest = true;
-    }
 }elseif(!empty($isReallyUploadForm) || !empty($isReallyContactForm)){
     $isOnlyContactForm = true;
     $galeryIDshort = 'cf';
@@ -364,9 +360,6 @@ if(
     $currentUrl = $cglOriginPageUrl;
 }
 
-$cgFrontendPassthroughQueryArgs = cg1l_get_frontend_passthrough_query_args([
-    'is_ecommerce_test' => !empty($isEcommerceTest)
-]);
 $is_user_logged_in = is_user_logged_in();
 $logged_in_user = null;
 $wpUserId = get_current_user_id();
@@ -1644,7 +1637,7 @@ $cgParticipantStageClass = $cgParticipantInitial ? 'cg-participants-stage' : '';
                     'is_ecommerce_test' => !empty($isEcommerceTest)
                 ]);
                 echo "<div class='mainCGBackToGalleryButtonHrefContainer'>";
-                    echo "<a href='$pageGalleries' class='mainCGBackToGalleryButtonHref' data-cg-gid='$galeryIDuserForJs'>";
+                    echo "<a href='".esc_url($pageGalleries)."' class='mainCGBackToGalleryButtonHref' data-cg-gid='$galeryIDuserForJs'>";
                     echo "<div id='mainCGBackToGalleryButton$galeryIDuserForJs' class='mainCGBackToGalleryButton'>$language_BackToGalleries</div>";
                     echo "</a>";
                 echo "</div>";
@@ -1661,7 +1654,7 @@ $cgParticipantStageClass = $cgParticipantInitial ? 'cg-participants-stage' : '';
                         'is_ecommerce_test' => !empty($isEcommerceTest)
                     ]);
                     echo "<div class='mainCGBackToGalleryButtonHrefContainer'>";
-                    echo "<a href='$pageGalleries' class='mainCGBackToGalleryButtonHref' data-cg-gid='$galeryIDuserForJs'>";
+                    echo "<a href='".esc_url($pageGalleries)."' class='mainCGBackToGalleryButtonHref' data-cg-gid='$galeryIDuserForJs'>";
                     echo "<div id='mainCGBackToGalleryButton$galeryIDuserForJs' class='mainCGBackToGalleryButton'>$language_BackToGalleries</div>";
                     echo "</a>";
                     echo "</div>";

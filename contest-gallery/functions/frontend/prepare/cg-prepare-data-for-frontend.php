@@ -2180,6 +2180,13 @@ if (!function_exists('cg1l_get_images_full_data_frontend_for_galleries')) {
                     $optionsToCheck = $optionsToCheckSource;
                 }
 
+                // Card copy belongs to the displayed shortcode, independently of preview/rating options.
+                $galleryCardOptions = cg_member_options_from_source($optionsToCheckSource,$galleryIdToCheck,$shortcode_name);
+                $galleryCardTexts = array();
+                foreach(array('MainTitleGalleriesView','SubTitleGalleriesView','ThirdTitleGalleriesView') as $galleryCardTextKey){
+                    $galleryCardTexts[$galleryCardTextKey] = isset($galleryCardOptions['pro'][$galleryCardTextKey]) ? $galleryCardOptions['pro'][$galleryCardTextKey] : '';
+                }
+
                 $imageDataJsonFiles = glob($wp_upload_dir['basedir'].'/contest-gallery/gallery-id-'.$galleryIdToCheck.'/json/image-data/*.json');
 
                 $imageIDs = [];
@@ -2217,15 +2224,7 @@ if (!function_exists('cg1l_get_images_full_data_frontend_for_galleries')) {
                     $imagesFullData[$time] = cg_get_empty_entry_values();
                     $imagesFullData[$time]['id'] = $time;// same placeholder ID for PHP cards and the JS runtime
                     $imagesFullData[$time]['PositionNumber'] = $PositionNumber;
-                    if(!empty($optionsToCheck['pro']['MainTitleGalleriesView'])){
-                        $imagesFullData[$time]['MainTitleGalleriesView'] = $optionsToCheck['pro']['MainTitleGalleriesView'];
-                    }
-                    if(!empty($optionsToCheck['pro']['SubTitleGalleriesView'])){
-                        $imagesFullData[$time]['SubTitleGalleriesView'] = $optionsToCheck['pro']['SubTitleGalleriesView'];
-                    }
-                    if(!empty($optionsToCheck['pro']['ThirdTitleGalleriesView'])){
-                        $imagesFullData[$time]['ThirdTitleGalleriesView'] = $optionsToCheck['pro']['ThirdTitleGalleriesView'];
-                    }
+                    $imagesFullData[$time] = array_merge($imagesFullData[$time],$galleryCardTexts);
 
                     $imagesFullData[$time]['gidToShow'] = $galleryIdToCheck;
                     $imagesFullData[$time]['gid'] = $galleryIdToCheck;
@@ -2320,15 +2319,7 @@ if (!function_exists('cg1l_get_images_full_data_frontend_for_galleries')) {
                     $jsonFileData['AllowRatingAverageToCheck'] = (!empty($optionsToCheck['general']['AllowRatingAverage'])) ? 1 : 0;
                     $jsonFileData['PositionNumber'] = $PositionNumber;
 
-                    if(!empty($optionsToCheck['pro']['MainTitleGalleriesView'])){
-                        $jsonFileData['MainTitleGalleriesView'] = $optionsToCheck['pro']['MainTitleGalleriesView'];
-                    }
-                    if(!empty($optionsToCheck['pro']['SubTitleGalleriesView'])){
-                        $jsonFileData['SubTitleGalleriesView'] = $optionsToCheck['pro']['SubTitleGalleriesView'];
-                    }
-                    if(!empty($optionsToCheck['pro']['ThirdTitleGalleriesView'])){
-                        $jsonFileData['ThirdTitleGalleriesView'] = $optionsToCheck['pro']['ThirdTitleGalleriesView'];
-                    }
+                    $jsonFileData = array_merge($jsonFileData,$galleryCardTexts);
 
                     if(!empty($optionsToCheck['pro']['ConsentYoutube'])){
                         $jsonFileData['isCGalleriesConsentYoutube'] = $optionsToCheck['pro']['ConsentYoutube'];

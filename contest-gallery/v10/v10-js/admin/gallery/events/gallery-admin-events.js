@@ -1958,13 +1958,12 @@ debugger
             cgJsClassAdmin.gallery.functions.hideCgBackendBackgroundDropAndContainer();
 
             if(isDetach){
-                var detachedUserLogin = $cg_backend_info_user_link_container.find('.cg_added_by_username').text();
+                user_login = $cg_backend_info_user_link_container.find('.cg_added_by_username').text();
                 $cg_backend_info_user_link_container.find('.cg_added_by, .cg_image_action_href.cg_load_backend_link, .cg_attach_to_another_user_title, .cg_attach_to_another_user').remove();
                 var $cg_attach_to_another_user_title = $('<div class="cg_attach_to_another_user_title">User assignment</div>');
                 var $cg_attach_to_another_user = $('<div class="cg_action_button cg_attach_to_another_user ">Attach registered user</div>');
                 $cg_backend_info_user_link_container.prepend($cg_attach_to_another_user);
                 $cg_backend_info_user_link_container.prepend($cg_attach_to_another_user_title);
-                cgJsClassAdmin.gallery.functions.setAndAppearBackendGalleryDynamicMessage('Entry detached from <br><b style="color: black !important;">'+detachedUserLogin+'</b>',true);
             }else{
                 var responseData = response.data ? response.data : {};
                 WpUserId = responseData.user_id ? responseData.user_id : WpUserId;
@@ -1982,8 +1981,11 @@ debugger
                 $cg_backend_info_user_link_container.prepend($cg_attach_to_another_user_title);
                 $cg_backend_info_user_link_container.prepend($cg_action_href);
                 $cg_backend_info_user_link_container.prepend($cg_added_by);
-                cgJsClassAdmin.gallery.functions.setAndAppearBackendGalleryDynamicMessage('Entry attached to&nbsp;<br><b style="color: black !important;">'+user_login+'</b>',true);
             }
+
+            var $assignmentMessage = $('<span>').text(isDetach ? 'Entry detached from' : 'Entry attached to');
+            $assignmentMessage.append('<br>', $('<b style="color: black !important;"></b>').text(user_login));
+            cgJsClassAdmin.gallery.functions.setAndAppearBackendGalleryDynamicMessage($assignmentMessage,true);
 
             if($('#cgWpUserIdFilterValue').length){
                 if($('#cgWpUserIdFilterValue').val()){

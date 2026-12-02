@@ -6,16 +6,13 @@ if(!function_exists('cg1l_get_frontend_passthrough_query_args')){
 	function cg1l_get_frontend_passthrough_query_args($args = []){
 		$args = (is_array($args)) ? $args : [];
 
-		if(!empty($args['query_args']) && is_array($args['query_args'])){
-			return $args['query_args'];
-		}
-
+		$source = !empty($args['query_args']) && is_array($args['query_args']) ? $args['query_args'] : $_GET;
 		$queryArgs = [];
 		$allowedKeys = ['test','trest'];
 
 		foreach($allowedKeys as $allowedKey){
-			if(isset($_GET[$allowedKey]) && $_GET[$allowedKey] !== ''){
-				$queryArgs[$allowedKey] = sanitize_text_field(wp_unslash($_GET[$allowedKey]));
+			if(isset($source[$allowedKey]) && is_string($source[$allowedKey]) && preg_match('/\A[A-Za-z0-9_-]+\z/', $source[$allowedKey])){
+				$queryArgs[$allowedKey] = $source[$allowedKey];
 			}
 		}
 
@@ -41,7 +38,7 @@ if(!function_exists('cg1l_append_frontend_passthrough_query_args')){
 			return $url;
 		}
 
-		return add_query_arg($queryArgs, $url);
+		return add_query_arg(array_map('rawurlencode', $queryArgs), $url);
 	}
 }
 

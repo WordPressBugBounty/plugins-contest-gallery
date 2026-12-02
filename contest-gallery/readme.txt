@@ -4,8 +4,8 @@ Donate link: http://www.contest-gallery.com/
 Tags: gallery, file upload, voting, photo contest, user registration
 Requires at least: 5.6
 Requires PHP: 5.6
-Stable tag: 34.0.5
-Tested up to: 7.1.4
+Stable tag: 34.0.6
+Tested up to: 7.1.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -342,6 +342,14 @@ Contest Gallery participates in Patchstack’s Vulnerability Disclosure Program.
 To report a potential security vulnerability, use our [official Patchstack reporting form](https://patchstack.com/database/report/wordpress/plugin/contest-gallery). Include the affected plugin version and clear steps to reproduce the issue. Please do not post sensitive security details in public support topics.
 
 == Changelog ==
+
+= 34.0.6 =
+* NEW: Japanese translations for the front end.
+* FIXED: Gallery cards show the titles and description configured for each shortcode.
+* FIXED: Full Window thumbnails respect the rating visibility setting in no-voting galleries.
+* FIXED: Only saved entries count toward the upload limit.
+* IMPROVED: Bulk uploads check the total file size before sending. Upload limit and connection messages can be translated, and limit notices can be dismissed.
+* SECURITY: Security hardening.
 
 = 34.0.5 =
 * NEW: Offer products at a reduced price with the regular price shown alongside.

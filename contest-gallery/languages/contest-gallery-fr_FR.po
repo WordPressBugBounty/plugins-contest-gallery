@@ -3205,3 +3205,11 @@ msgstr "La commande en environnement de test est réservée aux administrateurs 
 #: functions/ecommerce/general/cg-ecommerce-free-translations.php
 msgid "Available in test mode. Live purchases require PRO."
 msgstr "Disponible en mode test. Les achats réels nécessitent PRO."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr "Cet envoi est trop volumineux. Veuillez envoyer moins de photos à la fois."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr "La connexion a échoué. Veuillez vérifier la galerie avant d’envoyer à nouveau vos photos."

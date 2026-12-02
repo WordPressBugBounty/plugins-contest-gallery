@@ -3206,3 +3206,11 @@ msgstr "La compra de prueba solo está disponible para administradores o mediant
 #: functions/ecommerce/general/cg-ecommerce-free-translations.php
 msgid "Available in test mode. Live purchases require PRO."
 msgstr "Disponible en modo de prueba. Las compras reales requieren PRO."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr "Los archivos seleccionados son demasiado grandes en conjunto. Sube menos fotos a la vez."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr "La conexión ha fallado. Revisa la galería antes de volver a subir fotos."

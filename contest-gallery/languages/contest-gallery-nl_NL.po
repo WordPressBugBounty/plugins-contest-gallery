@@ -3206,3 +3206,11 @@ msgstr "Afrekenen in de sandbox is alleen beschikbaar voor beheerders of via een
 #: functions/ecommerce/general/cg-ecommerce-free-translations.php
 msgid "Available in test mode. Live purchases require PRO."
 msgstr "Beschikbaar in testmodus. Echte aankopen vereisen PRO."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr "De geselecteerde bestanden zijn samen te groot. Upload minder foto’s tegelijk."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr "De verbinding is mislukt. Controleer de galerij voordat je opnieuw foto’s uploadt."

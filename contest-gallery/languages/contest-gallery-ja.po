@@ -1,0 +1,3193 @@
+# Japanese translation of Contest Gallery frontend strings.
+# Includes contributions from the Japanese WordPress Polyglots community.
+# https://translate.wordpress.org/projects/wp-plugins/contest-gallery/stable/ja/default/
+# Distributed under the same license as Contest Gallery.
+msgid ""
+msgstr ""
+"Project-Id-Version: Contest Gallery\n"
+"PO-Revision-Date: 2026-12-01 07:49+0100\n"
+"Last-Translator: Contest Gallery contributors\n"
+"Language-Team: Japanese WordPress Polyglots and Contest Gallery contributors\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: check-language-ecommerce.php:41
+msgid "Buy now"
+msgstr "今すぐ購入"
+
+#: check-language-ecommerce.php:43
+msgid "Add to cart"
+msgstr "カートに追加"
+
+#: check-language-ecommerce.php:45
+msgid "Shopping cart"
+msgstr "お買い物カート"
+
+#: check-language-ecommerce.php:47
+msgid "Close shopping cart"
+msgstr "お買い物カートを閉じる"
+
+#: check-language-ecommerce.php:49
+msgid "Invoice"
+msgstr "請求書"
+
+#: check-language-ecommerce.php:51
+msgid "Download invoice"
+msgstr "請求書をダウンロード"
+
+#: check-language-ecommerce.php:53
+msgid "Billing address different from delivery address"
+msgstr "請求先住所は配送先住所と異なる"
+
+#: check-language-ecommerce.php:55
+msgid "Country"
+msgstr "国"
+
+#: check-language-ecommerce.php:57
+msgid "Price"
+msgstr "価格"
+
+#: check-language-ecommerce.php:59
+msgid "Quantity"
+msgstr "数量"
+
+#: check-language-ecommerce.php:61
+msgid "Shipping"
+msgstr "配送"
+
+#: check-language-ecommerce.php:63 check-language-ecommerce.php:65
+msgid "Alternative shipping"
+msgstr "代替配送"
+
+#: check-language-ecommerce.php:67
+msgid "Alternative shipping costs"
+msgstr "代替送料"
+
+#: check-language-ecommerce.php:69
+msgid "Standard shipping costs"
+msgstr "標準送料"
+
+#: check-language-ecommerce.php:71
+msgid "Free shipping"
+msgstr "送料無料"
+
+#: check-language-ecommerce.php:73 check-language.php:128
+msgid "Download"
+msgstr "ダウンロード"
+
+#: check-language-ecommerce.php:75
+msgid "Please check agreement"
+msgstr "同意事項にチェックを入れてください"
+
+#: check-language-ecommerce.php:77
+msgid "Shipping country not allowed"
+msgstr "配送できない国です"
+
+#: check-language-ecommerce.php:80
+msgid "Select country"
+msgstr "国を選択"
+
+#: check-language-ecommerce.php:82
+msgid "Shipping only possible for the following countries"
+msgstr "次の国にのみ配送可能"
+
+#: check-language-ecommerce.php:84
+msgid "Shipping address"
+msgstr "配送先住所"
+
+#: check-language-ecommerce.php:88
+msgid "Billing address"
+msgstr "請求先住所"
+
+#: check-language-ecommerce.php:90
+msgid "First Name"
+msgstr "名"
+
+#: check-language-ecommerce.php:92
+msgid "Last Name"
+msgstr "姓"
+
+#: check-language-ecommerce.php:94
+msgid "Company"
+msgstr "会社名"
+
+#: check-language-ecommerce.php:96
+msgid "Address Line 1"
+msgstr "住所1"
+
+#: check-language-ecommerce.php:98
+msgid "Address Line 2"
+msgstr "住所2"
+
+#: check-language-ecommerce.php:100
+msgid "City"
+msgstr "市区町村"
+
+#: check-language-ecommerce.php:102
+msgid "Postal Code"
+msgstr "郵便番号"
+
+#: check-language-ecommerce.php:104
+msgid "Select state/territory"
+msgstr "州 / 地域を選択"
+
+#: check-language-ecommerce.php:106
+msgid "Billing address identical to delivery address"
+msgstr "請求先住所は配送先住所と同じ"
+
+#: check-language-ecommerce.php:108
+msgid "Date of invoice"
+msgstr "請求日"
+
+#: check-language-ecommerce.php:110
+msgid "Payment date"
+msgstr "支払日"
+
+#: check-language-ecommerce.php:112
+msgid "Paid via"
+msgstr "支払い方法"
+
+#: check-language-ecommerce.php:114
+msgid "PayPal"
+msgstr "PayPal"
+
+#: check-language-ecommerce.php:116
+msgid "Stripe"
+msgstr "Stripe"
+
+#: check-language-ecommerce.php:118
+msgid "Nr."
+msgstr "番号"
+
+#: check-language-ecommerce.php:120
+msgid "Tax rate"
+msgstr "税率"
+
+#: check-language-ecommerce.php:122
+msgid "VAT Number"
+msgstr "VAT 番号"
+
+#: check-language-ecommerce.php:124
+msgid "optional"
+msgstr "任意"
+
+#: check-language-ecommerce.php:126
+msgid "Price unit net"
+msgstr "税抜単価"
+
+#: check-language-ecommerce.php:128
+msgid "Price total net"
+msgstr "税抜合計金額"
+
+#: check-language-ecommerce.php:130
+msgid "Total net"
+msgstr "税抜合計"
+
+#: check-language-ecommerce.php:132
+msgid "Total gross"
+msgstr "税込合計"
+
+#: check-language-ecommerce.php:134
+msgid "Total price"
+msgstr "合計金額"
+
+#: check-language-ecommerce.php:136
+msgid "Added to shopping cart"
+msgstr "お買い物カートに追加しました"
+
+#: check-language-ecommerce.php:138
+msgid "To shopping cart"
+msgstr "お買い物カートへ"
+
+#: check-language-ecommerce.php:140
+msgid "Title"
+msgstr "タイトル"
+
+#: check-language-ecommerce.php:142
+msgid "Key"
+msgstr "キー"
+
+#: check-language-ecommerce.php:144
+msgid "Copy Key"
+msgstr "キーをコピー"
+
+#: check-language-ecommerce.php:146
+msgid "No products selected"
+msgstr "商品が選択されていません"
+
+#: check-language-ecommerce.php:148
+msgid "Full order details"
+msgstr "注文の全詳細"
+
+#: check-language-ecommerce.php:150
+msgid "Order number"
+msgstr "注文番号"
+
+#: check-language-ecommerce.php:152
+msgid "Your order was successful. You will be redirected."
+msgstr "注文が完了しました。リダイレクトします。"
+
+#: check-language-ecommerce.php:154
+msgid "Order failed. Please contact administrator."
+msgstr "注文に失敗しました。管理者にお問い合わせください。"
+
+#: check-language-ecommerce.php:156
+msgid "Checkout processing impossible. No internet connection."
+msgstr "購入手続きを処理できません。インターネット接続がありません。"
+
+#: check-language-ecommerce.php:158
+msgid "Maximum uploads"
+msgstr "アップロード数の上限"
+
+#: check-language-ecommerce.php:160
+msgid "Uploaded"
+msgstr "アップロード済み"
+
+#: check-language-ecommerce.php:162
+msgid "All uploads used"
+msgstr "アップロード可能回数をすべて使用済み"
+
+#: check-language-general.php:40
+#: functions/general/registry/cg-registry-functions.php:74
+msgid "Account"
+msgstr "アカウント"
+
+#: check-language-general.php:42
+msgid "Edit profile"
+msgstr "プロフィールを編集"
+
+#: check-language-general.php:44
+msgid "Log out"
+msgstr "ログアウト"
+
+#: check-language-general.php:46 check-language.php:400
+msgid "This nickname is already taken"
+msgstr "このニックネームはすでに使用されています"
+
+#: check-language-general.php:48
+msgid "Contest Gallery profile information"
+msgstr "Contest Gallery のプロフィール情報"
+
+#: check-language-general.php:50
+msgid "Remove profile image"
+msgstr "プロフィール画像を削除"
+
+#: check-language-general.php:52 check-language.php:308
+msgid "This file type is not allowed"
+msgstr "このファイル形式は許可されていません"
+
+#: check-language-general.php:54 check-language.php:310
+msgid "The selected file is too large, max allowed size"
+msgstr "選択したファイルは大きすぎます。許可される最大サイズ:"
+
+#: check-language-general.php:56
+msgid "Select your image"
+msgstr "画像を選択"
+
+#: check-language-general.php:58
+msgid "Required"
+msgstr "必須"
+
+#: check-language-general.php:60
+msgid "Remove"
+msgstr "削除"
+
+#: check-language-general.php:62
+msgid "content blocked"
+msgstr "コンテンツをブロック中"
+
+#: check-language-general.php:64
+msgid "To view the content you must agree privacy policy"
+msgstr "コンテンツを表示するにはプライバシーポリシーに同意する必要があります"
+
+#: check-language-general.php:66
+msgid "I Agree"
+msgstr "同意する"
+
+#: check-language-general.php:68
+msgid ""
+"By agreeing all content on this page gets unblocked during current session"
+msgstr ""
+"同意すると、現在のセッション中はこのページのすべてのコンテンツのブロックを解除"
+"します"
+
+#: check-language-general.php:70
+msgid "content"
+msgstr "コンテンツ"
+
+#: check-language-general.php:72
+msgid "Until current tab gets closed"
+msgstr "現在のタブを閉じるまで"
+
+#: check-language-general.php:74
+msgid "Back to gallery"
+msgstr "ギャラリーに戻る"
+
+#: check-language-general.php:76
+msgid "Back to galleries"
+msgstr "ギャラリー一覧に戻る"
+
+#: check-language-general.php:78
+msgid "No gallery entries"
+msgstr "ギャラリーの応募作品がありません"
+
+#: check-language-general.php:80
+msgid "Resend confirmation email"
+msgstr "確認メールを再送信"
+
+#: check-language-general.php:82
+msgid "Confirmation link expired"
+msgstr "確認リンクの有効期限が切れています"
+
+#: check-language-general.php:84
+msgid "E-mail sent"
+msgstr "メールを送信しました"
+
+#: check-language-general.php:86
+msgid "Activation key not found"
+msgstr "有効化キーが見つかりません"
+
+#: check-language-general.php:88
+msgid "A PIN has been sent to your email"
+msgstr "PIN をメールで送信しました"
+
+#: check-language-general.php:90
+msgid "Enter PIN"
+msgstr "PIN を入力"
+
+#: check-language-general.php:92
+msgid "Send PIN"
+msgstr "PIN を送信"
+
+#: check-language-general.php:94
+msgid "Confirm PIN"
+msgstr "PIN を確認"
+
+#: check-language-general.php:96
+msgid "Send new PIN"
+msgstr "新しい PIN を送信"
+
+#: check-language-general.php:98
+msgid "Incorrect PIN. Please try again."
+msgstr "PIN が正しくありません。もう一度お試しください。"
+
+#: check-language-general.php:100
+msgid "PIN has expired. Please request a new one."
+msgstr "PIN の有効期限が切れています。新しい PIN をリクエストしてください。"
+
+#: check-language-general.php:102
+msgid "Only jury members can vote"
+msgstr "審査員のみ投票できます"
+
+#: check-language.php:56
+msgid "Participation form"
+msgstr "参加フォーム"
+
+#: check-language.php:58
+msgid "Minimize participation form"
+msgstr "参加フォームを最小化"
+
+#: check-language.php:60
+msgid "Further entry"
+msgstr "さらに応募作品を表示"
+
+#: check-language.php:62
+msgid "Search"
+msgstr "検索"
+
+#: check-language.php:64
+msgid "Sort by"
+msgstr "並び替え"
+
+#: check-language.php:66
+msgid "Random sort"
+msgstr "ランダムに並べ替え"
+
+#: check-language.php:68
+msgid "Show all categories"
+msgstr "すべてのカテゴリーを表示"
+
+#: check-language.php:70
+msgid "Show less categories"
+msgstr "カテゴリーの表示を減らす"
+
+#: check-language.php:72
+msgid "Masonry"
+msgstr "メイソンリー"
+
+#: check-language.php:74
+msgid "Slider view"
+msgstr "スライダービュー"
+
+#: check-language.php:76
+msgid "Blog view"
+msgstr "ブログ表示"
+
+#: check-language.php:78
+msgid "Thumb view"
+msgstr "サムネイル表示"
+
+#: check-language.php:80
+msgid "Height view"
+msgstr "高さビュー"
+
+#: check-language.php:82
+msgid "Row view"
+msgstr "行ビュー"
+
+#: check-language.php:84
+msgid "Dark style"
+msgstr "暗いスタイル"
+
+#: check-language.php:86
+msgid "Bright style"
+msgstr "明るいスタイル"
+
+#: check-language.php:88
+msgid "Select page"
+msgstr "ページを選択"
+
+#: check-language.php:90
+msgid "Previous page"
+msgstr "前のページ"
+
+#: check-language.php:92
+msgid "Next page"
+msgstr "次のページ"
+
+#: check-language.php:94
+msgid "Previous entry"
+msgstr "前の応募作品"
+
+#: check-language.php:96
+msgid "Next entry"
+msgstr "次の応募作品"
+
+#: check-language.php:98
+msgid "Previous file in entry"
+msgstr "応募作品内の前のファイル"
+
+#: check-language.php:100
+msgid "Next file in entry"
+msgstr "応募作品内の次のファイル"
+
+#: check-language.php:102
+msgid "Go to top of the gallery"
+msgstr "ギャラリーの先頭に移動"
+
+#: check-language.php:104
+msgid "Search or sort"
+msgstr "検索または並べ替え"
+
+#: check-language.php:106
+msgid "Close"
+msgstr "閉じる"
+
+#: check-language.php:108
+msgid "Open gallery in full window"
+msgstr "ギャラリーをウィンドウ全体に表示"
+
+#: check-language.php:110
+msgid "Close view"
+msgstr "表示を閉じる"
+
+#: check-language.php:112
+msgid "Full screen mode"
+msgstr "全画面表示"
+
+#: check-language.php:114
+msgid "Close full screen mode"
+msgstr "全画面表示を終了"
+
+#: check-language.php:116
+msgid "Copy gallery file link"
+msgstr "ギャラリーのファイルのリンクをコピー"
+
+#: check-language.php:118
+msgid "Copy gallery entry link"
+msgstr "ギャラリーの応募作品のリンクをコピー"
+
+#: check-language.php:120
+msgid "Copy original file source link"
+msgstr "元ファイルのソースリンクをコピー"
+
+#: check-language.php:122
+msgid "Share to"
+msgstr "共有先"
+
+#: check-language.php:124
+msgid "Open original file in new tab"
+msgstr "元ファイルを新しいタブで開く"
+
+#: check-language.php:126
+msgid "Download original file"
+msgstr "元ファイルをダウンロード"
+
+#: check-language.php:130
+msgid "Service"
+msgstr "サービス"
+
+#: check-language.php:132
+msgid "Delete entry"
+msgstr "応募作品を削除"
+
+#: check-language.php:134
+msgid "Delete entries"
+msgstr "応募作品を削除"
+
+#: check-language.php:136
+msgid "Show more info"
+msgstr "情報をさらに表示"
+
+#: check-language.php:138
+msgid "Show less info"
+msgstr "情報の表示を減らす"
+
+#: check-language.php:140
+msgid "Add comment"
+msgstr "コメントを追加"
+
+#: check-language.php:142
+msgid "Show more comments"
+msgstr "コメントをさらに表示"
+
+#: check-language.php:144
+msgid "Show less comments"
+msgstr "コメントの表示を減らす"
+
+#: check-language.php:146
+msgid "Add an emoji"
+msgstr "絵文字を追加"
+
+#: check-language.php:148
+msgid "Hide emojis"
+msgstr "絵文字を非表示"
+
+#: check-language.php:150
+msgid "Vote"
+msgstr "投票"
+
+#: check-language.php:152
+msgid "Thank you for voting"
+msgstr "投票ありがとうございます"
+
+#: check-language.php:154
+msgid "Undo your last vote"
+msgstr "最後の投票を取り消す"
+
+#: check-language.php:157
+msgid "of"
+msgstr "/"
+
+#: check-language.php:159
+msgid "No files found"
+msgstr "ファイルが見つかりませんでした"
+
+#: check-language.php:161
+msgid "No entries found"
+msgstr "応募作品が見つかりませんでした"
+
+#: check-language.php:163
+msgid "Random"
+msgstr "ランダム"
+
+#: check-language.php:165
+msgid "Custom"
+msgstr "カスタム"
+
+#: check-language.php:167
+msgid "Date descend"
+msgstr "投稿日降順"
+
+#: check-language.php:169
+msgid "Date ascend"
+msgstr "投稿日昇順"
+
+#: check-language.php:171
+msgid "Comments descend"
+msgstr "コメント降順"
+
+#: check-language.php:173
+msgid "Comments ascend"
+msgstr "コメント昇順"
+
+#: check-language.php:175
+msgid "Rating descend"
+msgstr "評価降順"
+
+#: check-language.php:177
+msgid "Rating ascend"
+msgstr "評価昇順"
+
+#: check-language.php:179
+msgid "Rating quantity descend"
+msgstr "評価数を下げる"
+
+#: check-language.php:181
+msgid "Rating quantity ascend"
+msgstr "評価数を上げる"
+
+#: check-language.php:183
+msgid "Rating average descend"
+msgstr "評価平均値を下げる"
+
+#: check-language.php:185
+msgid "Rating average ascend"
+msgstr "評価平均値を上げる"
+
+#: check-language.php:183
+msgid "Rating sum descend"
+msgstr "評価の合計の降順"
+
+#: check-language.php:185
+msgid "Rating sum ascend"
+msgstr "評価の合計の昇順"
+
+#: check-language.php:187
+msgid "Full size"
+msgstr "フルサイズ"
+
+#: check-language.php:189
+msgid "Picture comments"
+msgstr "画像コメント"
+
+#: check-language.php:191
+msgid "Comments"
+msgstr "コメント"
+
+#: check-language.php:193
+msgid "Your comment"
+msgstr "あなたのコメント"
+
+#: check-language.php:195
+msgid "Name"
+msgstr "名前"
+
+#: check-language.php:197
+msgid "Comment"
+msgstr "コメント"
+
+#: check-language.php:199
+msgid "I am not a robot"
+msgstr "私はロボットではありません"
+
+#: check-language.php:201
+msgid "You can not vote in own gallery"
+msgstr "自分のギャラリーには投票できません"
+
+#: check-language.php:203
+msgid "You can not comment in own gallery"
+msgstr "自分のギャラリーにはコメントできません"
+
+#: check-language.php:205
+msgid "You have to be logged in to comment"
+msgstr "コメントするにはログインする必要があります"
+
+#: check-language.php:207
+msgid "Please use available emojis"
+msgstr "利用可能な絵文字を使用してください"
+
+#: check-language.php:209
+msgid "Emojis are not allowed"
+msgstr "絵文字は使用できません"
+
+#: check-language.php:211
+msgid "Send"
+msgstr "送信"
+
+#: check-language.php:214
+msgid "File was deleted"
+msgstr "ファイルを削除しました"
+
+#: check-language.php:217
+msgid "Files were deleted"
+msgstr "ファイルを削除しました"
+
+#: check-language.php:220
+msgid "Successfully logged in via Google. Page will be reloaded..."
+msgstr "Google でログインしました。ページを再読み込みします…"
+
+#: check-language.php:224
+msgid "Second"
+msgstr "秒"
+
+#: check-language.php:226
+msgid "Seconds"
+msgstr "秒"
+
+#: check-language.php:228
+msgid "Minute"
+msgstr "分"
+
+#: check-language.php:230
+msgid "Minutes"
+msgstr "分"
+
+#: check-language.php:232
+msgid "Hour"
+msgstr "時間"
+
+#: check-language.php:234
+msgid "Hours"
+msgstr "時間"
+
+#: check-language.php:236
+msgid "Day"
+msgstr "日"
+
+#: check-language.php:238
+msgid "Days"
+msgstr "日"
+
+#: check-language.php:240
+msgid "Week"
+msgstr "週"
+
+#: check-language.php:242
+msgid "Weeks"
+msgstr "週"
+
+#: check-language.php:244
+msgid "Month"
+msgstr "か月"
+
+#: check-language.php:246
+msgid "Months"
+msgstr "か月"
+
+#: check-language.php:248
+msgid "Year"
+msgstr "年"
+
+#: check-language.php:250
+msgid "Years"
+msgstr "年"
+
+#: check-language.php:254
+msgid "Delete entry?"
+msgstr "応募作品を削除しますか ?"
+
+#: check-language.php:256
+msgid "Delete entries?"
+msgstr "応募作品を削除しますか ?"
+
+#: check-language.php:258
+msgid "Entry successfully deleted"
+msgstr "応募作品を削除しました"
+
+#: check-language.php:260
+msgid "Entries successfully deleted"
+msgstr "応募作品を削除しました"
+
+#: check-language.php:262
+msgid "Edit"
+msgstr "編集"
+
+#: check-language.php:263
+msgid "Save"
+msgstr "保存"
+
+#: check-language.php:265
+msgid "Data saved"
+msgstr "データを保存しました"
+
+#: check-language.php:267
+msgid "Only visible to registered and logged in owner of the entry"
+msgstr "登録・ログイン済みの応募作品の所有者にのみ表示"
+
+#: check-language.php:269
+msgid "Original file source link copied"
+msgstr "元ファイルのソースリンクをコピーしました"
+
+#: check-language.php:271
+msgid "Gallery file link copied"
+msgstr "ギャラリーのファイルのリンクをコピーしました"
+
+#: check-language.php:273
+msgid "Gallery entry link copied"
+msgstr "ギャラリーの応募作品のリンクをコピーしました"
+
+#: check-language.php:275
+msgid "Sum"
+msgstr "合計"
+
+#: check-language.php:277
+msgid "Your vote"
+msgstr "自分の投票"
+
+#: check-language.php:283
+msgid "A comment is required to vote"
+msgstr "投票にはコメントが必要です"
+
+#: check-language.php:287
+msgid "Leave a comment"
+msgstr "コメントを残す"
+
+#: check-language.php:280
+msgid "The name field must contain two characters or more"
+msgstr "名前欄は2文字以上で入力してください"
+
+#: check-language.php:282
+msgid "The comment field must contain three characters or more"
+msgstr "コメント欄は3文字以上で入力してください"
+
+#: check-language.php:284
+msgid "Plz check the checkbox to prove that you are not a robot"
+msgstr ""
+"ロボットではないことを証明するためにチェックボックスにチェックを入れてください"
+
+#: check-language.php:286
+msgid "Your comment will be reviewed"
+msgstr "コメントは審査後に公開されます"
+
+#: check-language.php:288 check-language.php:290
+msgid "Thank you for your comment"
+msgstr "コメントをありがとうございます"
+
+#: check-language.php:292
+msgid "You have already voted for this entry"
+msgstr "この応募作品にはすでに投票済みです"
+
+#: check-language.php:294
+msgid "This entry is not a winner"
+msgstr "この応募作品は入賞していません"
+
+#: check-language.php:296
+msgid "You have already voted for this category"
+msgstr "このカテゴリーにはすでに投票済みです"
+
+#: check-language.php:298
+msgid "You have no more votes in this category"
+msgstr "このカテゴリーの残りの投票数はありません"
+
+#: check-language.php:300
+msgid "You have already used all your votes"
+msgstr "投票可能回数をすべて使用しました"
+
+#: check-language.php:304
+msgid "You cannot vote for your own entry"
+msgstr "自分の応募作品には投票できません"
+
+#: check-language.php:306
+msgid "Only registered users are allowed to vote"
+msgstr "登録ユーザーのみ投票できます"
+
+#: check-language.php:312
+msgid "The resolution of this image is"
+msgstr "画像の解像度"
+
+#: check-language.php:314
+msgid "Maximum number of files for one upload is"
+msgstr "1回のアップロードで許可されるファイル数の上限:"
+
+#: check-language.php:315
+msgid "Minimum number of files for one upload is"
+msgstr "1回のアップロードに必要なファイル数の下限:"
+
+#: check-language.php:317
+msgid "Maximum allowed resolution for JPG is"
+msgstr "JPG 最大解像度"
+
+#: check-language.php:319
+msgid "Maximum allowed width for JPG is"
+msgstr "JPG 最大幅"
+
+#: check-language.php:321
+msgid "Maximum allowed height for JPG is"
+msgstr "JPG 最大高"
+
+#: check-language.php:323
+msgid "Minimum required width for JPG is"
+msgstr "JPG に必要な最小の幅:"
+
+#: check-language.php:325
+msgid "Minimum required height for JPG is"
+msgstr "JPG に必要な最小の高さ:"
+
+#: check-language.php:327
+msgid "Maximum allowed resolution for PNG is"
+msgstr "PNG 最大解像度"
+
+#: check-language.php:329
+msgid "Maximum allowed width for PNG is"
+msgstr "PNG 最大幅"
+
+#: check-language.php:331
+msgid "Maximum allowed height for PNG is"
+msgstr "PNG 最大高"
+
+#: check-language.php:333
+msgid "Minimum required width for PNG is"
+msgstr "PNG に必要な最小の幅:"
+
+#: check-language.php:335
+msgid "Minimum required height for PNG is"
+msgstr "PNG に必要な最小の高さ:"
+
+#: check-language.php:337
+msgid "Maximum allowed resolution for GIF is"
+msgstr "GIF 最大解像度"
+
+#: check-language.php:339
+msgid "Maximum allowed width for GIF is"
+msgstr "GIF 最大幅"
+
+#: check-language.php:341
+msgid "Maximum allowed height for GIF is"
+msgstr "GIF 最大高"
+
+#: check-language.php:343
+msgid "Minimum required width for GIF is"
+msgstr "GIF に必要な最小の幅:"
+
+#: check-language.php:345
+msgid "Minimum required height for GIF is"
+msgstr "GIF に必要な最小の高さ:"
+
+#: check-language.php:347
+msgid "Maximum allowed width for ICO is"
+msgstr "ICO で許可される最大の幅:"
+
+#: check-language.php:349
+msgid "Maximum allowed height for ICO is"
+msgstr "ICO で許可される最大の高さ:"
+
+#: check-language.php:351
+msgid "You have to check this agreement"
+msgstr "この同意事項にチェックを入れる必要があります"
+
+#: check-language.php:353
+msgid "This email is not valid"
+msgstr "このメールアドレスは無効です"
+
+#: check-language.php:355
+msgid "Reset password link is not valid anymore"
+msgstr "パスワード再設定リンクは無効になりました"
+
+#: check-language.php:357
+msgid "Password successfully changed"
+msgstr "パスワードを変更しました"
+
+#: check-language.php:359
+msgid "Back to login form"
+msgstr "ログインフォームに戻る"
+
+#: check-language.php:361
+msgid "Min amount of characters"
+msgstr "最小文字数"
+
+#: check-language.php:363
+msgid "Max amount of characters"
+msgstr "最大文字数"
+
+#: check-language.php:365
+msgid "Select your file"
+msgstr "ファイルを選択"
+
+#: check-language.php:367
+msgid "The photo contest has not started yet"
+msgstr "写真コンテストはまだ開始していません"
+
+#: check-language.php:369
+msgid "The photo contest is over"
+msgstr "フォトコンテストは終了しました"
+
+#: check-language.php:371
+msgid "Hold left mouse to see user info"
+msgstr "マウスの左クリックを長押しすると、ユーザー情報が表示されます。"
+
+#: check-language.php:373
+msgid "Maximum amount of uploads per user is"
+msgstr "ユーザーによるアップロード最大量"
+
+#: check-language.php:375
+msgid "Maximum number of uploads for this category"
+msgstr "このカテゴリーのアップロード数の上限"
+
+#: check-language.php:377
+msgid "You have already uploaded"
+msgstr "すでにアップロード済みです"
+
+#: check-language.php:379
+msgid "You have already uploaded in category"
+msgstr "このカテゴリーにはすでにアップロード済みです"
+
+#: check-language.php:381
+msgid "Maximum amount of uploads left for you"
+msgstr "残りのアップロード可能回数の上限"
+
+#: check-language.php:386
+msgid "Lost password?"
+msgstr "パスワードをお忘れですか ?"
+
+#: check-language.php:388
+msgid "This email address is already registered"
+msgstr "このメールアドレスはすでに登録済みです"
+
+#: check-language.php:390
+msgid "This username is already taken"
+msgstr "このユーザー名はすでに使用されています"
+
+#: check-language.php:392
+msgid "Username or email"
+msgstr "ユーザー名またはメールアドレス"
+
+#: check-language.php:394
+msgid "Username or email required"
+msgstr "ユーザー名またはメールアドレスが必要です"
+
+#: check-language.php:396
+msgid "Username or email does not exist"
+msgstr "ユーザー名またはメールアドレスが存在しません"
+
+#: check-language.php:398
+msgid "This username already exists"
+msgstr "このユーザー名はすでに使用されています。"
+
+#: check-language.php:402
+msgid "Email"
+msgstr "メール"
+
+#: check-language.php:404
+msgid "An email was sent to reset password"
+msgstr "パスワード再設定用のメールを送信しました"
+
+#: check-language.php:406
+msgid "Type in your e-mail to receive link for resetting your password"
+msgstr ""
+"パスワード再設定用のリンクを受け取るにはメールアドレスを入力してください"
+
+#: check-language.php:408
+msgid "Email required"
+msgstr "メールアドレス必須"
+
+#: check-language.php:410
+msgid "Password"
+msgstr "パスワード"
+
+#: check-language.php:412
+msgid "Current Password"
+msgstr "現在のパスワード"
+
+#: check-language.php:414
+msgid "New Password"
+msgstr "新しいパスワード"
+
+#: check-language.php:416
+msgid "New Password repeat"
+msgstr "新しいパスワード (確認)"
+
+#: check-language.php:418
+msgid "Password required"
+msgstr "パスワードが必要です"
+
+#: check-language.php:420
+msgid "Email and password do not match"
+msgstr "メールアドレスとパスワードが一致しません"
+
+#: check-language.php:422
+msgid "Login and password do not match"
+msgstr "ログイン名とパスワードが一致しません"
+
+#: check-language.php:424
+msgid "Please fill out"
+msgstr "入力してください"
+
+#: check-language.php:426
+msgid "Passwords do not match"
+msgstr "パスワードが一致しません"
+
+#: check-language.php:428
+msgid "Upload"
+msgstr "アップロード"
+
+#: check-language.php:430
+msgid "Register"
+msgstr "登録"
+
+#: check-language.php:432
+msgid "Login"
+msgstr "ログイン"
+
+#: check-language.php:434
+msgid "Please select"
+msgstr "選択してください"
+
+#: check-language.php:436
+msgid "You have not selected"
+msgstr "選択されていません"
+
+#: check-language.php:438
+msgid "Please confirm"
+msgstr "確認してください"
+
+#: check-language.php:440
+msgid "File is not activated"
+msgstr "ファイルは有効化されていません"
+
+#: check-language.php:442
+msgid "Your email could not be confirmed."
+msgstr "メールを確認できませんでした。"
+
+#: check-language.php:444
+msgid "Please enter a valid URL"
+msgstr "有効な URL を入力してください"
+
+#: check-language.php:446
+msgid "Other"
+msgstr "その他"
+
+#: check-language.php:449
+msgid "Yes"
+msgstr "はい"
+
+#: check-language.php:450
+msgid "No"
+msgstr "いいえ"
+
+#: functions/general/registry/cg-registry-functions.php:75
+msgid "Logout?"
+msgstr "ログアウトしますか ?"
+
+#: functions/general/registry/cg-registry-functions.php:356
+msgid "Please enter a nickname."
+msgstr "ニックネームを入力してください。"
+
+#: functions/general/registry/cg-registry-functions.php:382
+msgid "This nickname is already in use. Please choose another one."
+msgstr "このニックネームはすでに使用されています。別の名前を選択してください。"
+
+#: functions/general/registry/create/cg-registry-create-functions.php:7
+msgid "Contest Gallery User since v14"
+msgstr "v14以降の Contest Gallery ユーザー"
+
+#: check-language.php
+msgid "rating"
+msgstr "評価"
+
+#: check-language.php
+msgid "ratings"
+msgstr "評価"
+
+#: check-language-paid-actions.php
+msgid "Uploads"
+msgstr "アップロード"
+
+#: check-language-paid-actions.php
+msgid "Votes"
+msgstr "投票"
+
+#: check-language-paid-actions.php
+msgid "Upload credits"
+msgstr "アップロード用クレジット"
+
+#: check-language-paid-actions.php
+msgid "Voting credits"
+msgstr "投票用クレジット"
+
+#: check-language-paid-actions.php
+msgid "Comment credits"
+msgstr "コメント用クレジット"
+
+#: check-language-paid-actions.php
+msgid "upload credit"
+msgstr "アップロード用クレジット"
+
+#: check-language-paid-actions.php
+msgid "voting credit"
+msgstr "投票用クレジット"
+
+#: check-language-paid-actions.php
+msgid "comment credit"
+msgstr "コメント用クレジット"
+
+#: check-language-paid-actions.php
+msgid "Credits for {type} in gallery {number}"
+msgstr "ギャラリー{number}の{type}用クレジット"
+
+#: check-language-paid-actions.php
+msgid "credit"
+msgstr "クレジット"
+
+#: check-language-paid-actions.php
+msgid "credits"
+msgstr "クレジット"
+
+#: check-language-paid-actions.php
+msgid "each"
+msgstr "各"
+
+#: check-language-paid-actions.php
+msgid "Loading"
+msgstr "読み込み中"
+
+#: check-language-paid-actions.php
+msgid "or"
+msgstr "または"
+
+#: check-language-paid-actions.php check-language.php
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: check-language-paid-actions.php
+msgid "Not now"
+msgstr "後で"
+
+#: check-language-paid-actions.php
+msgid "Try again"
+msgstr "再試行"
+
+#: check-language-paid-actions.php
+msgid "Continue to gallery"
+msgstr "ギャラリーに進む"
+
+#: check-language-paid-actions.php
+msgid "Return to gallery"
+msgstr "ギャラリーに戻る"
+
+#: check-language-paid-actions.php
+msgid "Private payment preview"
+msgstr "非公開の支払いプレビュー"
+
+#: check-language-paid-actions.php
+msgid "Sandbox checkout test"
+msgstr "サンドボックス購入手続きのテスト"
+
+#: check-language-paid-actions.php
+msgid "Your gallery credits"
+msgstr "自分のギャラリーのクレジット"
+
+#: check-language-paid-actions.php
+msgid "Real test actions are saved and visible until reset"
+msgstr "実際のテスト操作は保存され、リセットするまで表示"
+
+#: check-language-paid-actions.php
+msgid "Real sandbox orders grant persistent gallery credits"
+msgstr "サンドボックスでの実際の注文で、保持されるギャラリーのクレジットを付与"
+
+#: check-language-paid-actions.php
+msgid "Buy only what you want to use"
+msgstr "使用したい分だけ購入"
+
+#: check-language-paid-actions.php
+msgid "Add test credits"
+msgstr "テスト用クレジットを追加"
+
+#: check-language-paid-actions.php
+msgid "Sandbox checkout"
+msgstr "サンドボックスの購入手続き"
+
+#: check-language-paid-actions.php
+msgid "Get credits"
+msgstr "クレジットを入手"
+
+#: check-language-paid-actions.php
+msgid "Buy credits in sandbox"
+msgstr "サンドボックスでクレジットを購入"
+
+#: check-language-paid-actions.php
+msgid "Buy gallery credits"
+msgstr "ギャラリーのクレジットを購入"
+
+#: check-language-paid-actions.php
+msgid "Reset test actions"
+msgstr "テスト操作をリセット"
+
+#: check-language-paid-actions.php
+msgid "{count} used here"
+msgstr "ここで{count}使用済み"
+
+#: check-language-paid-actions.php
+msgid "Get credits: {credits}"
+msgstr "クレジットを入手: {credits}"
+
+#: check-language-paid-actions.php
+msgid "Your credits are ready. You can continue in the gallery."
+msgstr "クレジットを利用できます。ギャラリーで続行してください。"
+
+#: check-language-paid-actions.php
+msgid "Sandbox test link unavailable"
+msgstr "サンドボックスのテストリンクは利用できません"
+
+#: check-language-paid-actions.php
+msgid ""
+"This link has expired, is invalid, or belongs to another test user. Create a "
+"new sandbox test link in the gallery settings."
+msgstr ""
+"このリンクは有効期限切れ、無効、または別のテストユーザーに割り当て済みです。"
+"ギャラリー設定で新しいサンドボックスのテストリンクを作成してください。"
+
+#: check-language-paid-actions.php
+msgid "Credits temporarily unavailable"
+msgstr "クレジットは一時的に利用できません"
+
+#: check-language-paid-actions.php
+msgid "Please try again in a moment"
+msgstr "少し待ってからもう一度お試しください"
+
+#: check-language-paid-actions.php
+msgid ""
+"Purchasing credits is temporarily unavailable. Please contact the gallery "
+"administrator."
+msgstr ""
+"クレジットの購入は一時的に利用できません。ギャラリー管理者にお問い合わせくださ"
+"い。"
+
+#: check-language-paid-actions.php
+msgid "CREDIT REQUIRED"
+msgstr "クレジットが必要です"
+
+#: check-language-paid-actions.php
+msgid "TEST CREDITS USED"
+msgstr "テスト用クレジット使用済み"
+
+#: check-language-paid-actions.php
+msgid "Upload credit required"
+msgstr "アップロード用クレジットが必要です"
+
+#: check-language-paid-actions.php
+msgid "Voting credit required"
+msgstr "投票用クレジットが必要です"
+
+#: check-language-paid-actions.php
+msgid "Comment credit required"
+msgstr "コメント用クレジットが必要です"
+
+#: check-language-paid-actions.php
+msgid "Buy upload credits to upload an entry to this gallery."
+msgstr ""
+"このギャラリーに応募作品をアップロードするにはアップロード用クレジットを購入し"
+"てください。"
+
+#: check-language-paid-actions.php
+msgid "Buy voting credits to vote in this gallery."
+msgstr "このギャラリーで投票するには投票用クレジットを購入してください。"
+
+#: check-language-paid-actions.php
+msgid "Buy comment credits to comment in this gallery."
+msgstr ""
+"このギャラリーでコメントするにはコメント用クレジットを購入してください。"
+
+#: check-language-paid-actions.php
+msgid "All test upload credits used"
+msgstr "テスト用アップロードクレジットをすべて使用済み"
+
+#: check-language-paid-actions.php
+msgid "All test voting credits used"
+msgstr "テスト用投票クレジットをすべて使用済み"
+
+#: check-language-paid-actions.php
+msgid "All test comment credits used"
+msgstr "テスト用コメントクレジットをすべて使用済み"
+
+#: check-language-paid-actions.php
+msgid ""
+"You have used all test upload credits for this gallery. Add more to keep "
+"testing."
+msgstr ""
+"このギャラリーのテスト用アップロードクレジットをすべて使用しました。テストを続"
+"けるには追加してください。"
+
+#: check-language-paid-actions.php
+msgid ""
+"You have used all test voting credits for this gallery. Add more to keep "
+"testing."
+msgstr ""
+"このギャラリーのテスト用投票クレジットをすべて使用しました。テストを続けるには"
+"追加してください。"
+
+#: check-language-paid-actions.php
+msgid ""
+"You have used all test comment credits for this gallery. Add more to keep "
+"testing."
+msgstr ""
+"このギャラリーのテスト用コメントクレジットをすべて使用しました。テストを続ける"
+"には追加してください。"
+
+#: check-language-paid-actions.php
+msgid "Add more test credits"
+msgstr "テスト用クレジットを追加"
+
+#: check-language-paid-actions.php
+msgid "Buy credits"
+msgstr "クレジットを購入"
+
+#: check-language-paid-actions.php
+msgid "COMMENT CREDITS"
+msgstr "コメント用クレジット"
+
+#: check-language-paid-actions.php
+msgid "Checking comment credits"
+msgstr "コメント用クレジットを確認中"
+
+#: check-language-paid-actions.php
+msgid "Please wait while your comment credits are checked."
+msgstr "コメント用クレジットを確認しています。しばらくお待ちください。"
+
+#: check-language-paid-actions.php
+msgid "Comment credits temporarily unavailable"
+msgstr "コメント用クレジットは一時的に利用できません"
+
+#: check-language-paid-actions.php
+msgid "Your comment credits could not be checked. Please try again."
+msgstr "コメント用クレジットを確認できませんでした。もう一度お試しください。"
+
+#: check-language-paid-actions.php
+msgid "YOUR CURRENT TEST CREDITS"
+msgstr "現在のテスト用クレジット"
+
+#: check-language-paid-actions.php
+msgid "YOUR CURRENT CREDITS"
+msgstr "現在のクレジット"
+
+#: check-language-paid-actions.php
+msgid "{count} {type} available"
+msgstr "{count} {type}を利用可能"
+
+#: check-language-paid-actions.php
+msgid "{count} {type} available, {selected} selected for checkout"
+msgstr "{count} {type}を利用可能、購入手続きに{selected}選択済み"
+
+#: check-language-paid-actions.php
+msgid "{count} {type} available, {selected} selected for test checkout"
+msgstr "{count} {type}を利用可能、テスト用の購入手続きに{selected}選択済み"
+
+#: check-language-paid-actions.php
+msgid "PRIVATE PAYMENT PREVIEW"
+msgstr "非公開の支払いプレビュー"
+
+#: check-language-paid-actions.php
+msgid "Reset saved test actions?"
+msgstr "保存済みのテスト操作をリセットしますか ?"
+
+#: check-language-paid-actions.php
+msgid ""
+"This removes every paid preview action in this gallery, including tests from "
+"other preview tabs and administrators."
+msgstr ""
+"このギャラリーの有料プレビュー操作をすべて削除します。他のプレビュータブや管理"
+"者によるテストも含まれます。"
+
+#: check-language-paid-actions.php
+msgid "TEST ACTIONS IN THIS GALLERY"
+msgstr "このギャラリーのテスト操作"
+
+#: check-language-paid-actions.php
+msgid "Test upload"
+msgstr "テスト用アップロード"
+
+#: check-language-paid-actions.php
+msgid "Test uploads"
+msgstr "テスト用アップロード"
+
+#: check-language-paid-actions.php
+msgid "Test vote"
+msgstr "テスト用投票"
+
+#: check-language-paid-actions.php
+msgid "Test votes"
+msgstr "テスト用投票"
+
+#: check-language-paid-actions.php
+msgid "Test comment"
+msgstr "テスト用コメント"
+
+#: check-language-paid-actions.php
+msgid "Test comments"
+msgstr "テスト用コメント"
+
+#: check-language-paid-actions.php
+msgid "saved test action will be removed"
+msgstr "保存済みのテスト操作を削除します"
+
+#: check-language-paid-actions.php
+msgid "saved test actions will be removed"
+msgstr "保存済みのテスト操作を削除します"
+
+#: check-language-paid-actions.php
+msgid "test credit will be restored to its original credit type"
+msgstr "テスト用クレジットを元のクレジットの種類に復元します"
+
+#: check-language-paid-actions.php
+msgid "test credits will be restored to their original credit types"
+msgstr "テスト用クレジットを元のクレジットの種類に復元します"
+
+#: check-language-paid-actions.php
+msgid ""
+"Preview uploads and their files are deleted completely. Everything attached "
+"to those entries is removed as well. Test credits used in this gallery are "
+"restored."
+msgstr ""
+"プレビュー用のアップロードとファイルを完全に削除します。その応募作品に添付され"
+"たものもすべて削除します。このギャラリーで使用したテスト用クレジットは復元され"
+"ます。"
+
+#: check-language-paid-actions.php
+msgid "SECURE TEST CHECKOUT"
+msgstr "安全なテスト用購入手続き"
+
+#: check-language-paid-actions.php
+msgid "Choose your free test credits"
+msgstr "無料のテスト用クレジットを選択"
+
+#: check-language-paid-actions.php
+msgid ""
+"Set the quantity directly in each checkout item. No money or payment details "
+"are used."
+msgstr ""
+"購入手続きの各項目で数量を直接設定してください。金銭や支払い情報は使用しませ"
+"ん。"
+
+#: check-language-paid-actions.php
+msgid "PRIVATE PREVIEW"
+msgstr "非公開プレビュー"
+
+#: check-language-paid-actions.php
+msgid "Visible only to you"
+msgstr "自分にのみ表示"
+
+#: check-language-paid-actions.php
+msgid "No real charge"
+msgstr "実際の請求はありません"
+
+#: check-language-paid-actions.php
+msgid "Payment data is never requested"
+msgstr "支払い情報の入力は不要です"
+
+#: check-language-paid-actions.php
+msgid "Persistent credits"
+msgstr "保持されるクレジット"
+
+#: check-language-paid-actions.php
+msgid "Available after reload"
+msgstr "再読み込み後も利用可能"
+
+#: check-language-paid-actions.php
+msgid "Choose a quantity above to continue."
+msgstr "続行するには上で数量を選択してください。"
+
+#: check-language-paid-actions.php
+msgid "Choose a test payment method"
+msgstr "テスト用の支払い方法を選択"
+
+#: check-language-paid-actions.php
+msgid "Clicking a method simulates approval and adds the selected credits."
+msgstr "方法をクリックすると承認を模擬し、選択したクレジットを追加します。"
+
+#: check-language-paid-actions.php
+msgid "Simulate secure payment"
+msgstr "安全な支払いをシミュレーション"
+
+#: check-language-paid-actions.php
+msgid "TEST MODE · {amount} {currency} will not be charged"
+msgstr "テストモード · {amount} {currency} の請求はありません"
+
+#: check-language-paid-actions.php
+msgid "Added test credits"
+msgstr "追加したテスト用クレジット"
+
+#: check-language-paid-actions.php
+msgid "TEST PAYMENT APPROVED"
+msgstr "テストの支払いを承認しました"
+
+#: check-language-paid-actions.php
+msgid "Your test credits are ready"
+msgstr "テスト用クレジットを利用できます"
+
+#: check-language-paid-actions.php
+msgid "{count} credit was added after the simulated {provider} approval."
+msgstr "{provider} の承認を模擬し、クレジットを{count}追加しました。"
+
+#: check-language-paid-actions.php
+msgid "{count} credits were added after the simulated {provider} approval."
+msgstr "{provider} の承認を模擬し、クレジットを{count}追加しました。"
+
+#: check-language-paid-actions.php
+msgid ""
+"No real order or payment was created. The credits remain available after "
+"reloading this gallery."
+msgstr ""
+"実際の注文や支払いは作成されていません。ギャラリーを再読み込みしてもクレジット"
+"は引き続き利用できます。"
+
+#: check-language-paid-actions.php
+msgid "Approving secure {provider} test payment…"
+msgstr "{provider} の安全なテスト支払いを承認中…"
+
+#: check-language-paid-actions.php
+msgid "The test payment could not be approved."
+msgstr "テストの支払いを承認できませんでした。"
+
+#: check-language-paid-actions.php
+msgid "REAL SANDBOX CHECKOUT"
+msgstr "実際のサンドボックス購入手続き"
+
+#: check-language-paid-actions.php
+msgid "SECURE CHECKOUT"
+msgstr "安全な購入手続き"
+
+#: check-language-paid-actions.php
+msgid "Choose persistent test credits"
+msgstr "再読み込み後も保持するテスト用クレジットを選択"
+
+#: check-language-paid-actions.php
+msgid "Choose your gallery credits"
+msgstr "ギャラリーのクレジットを選択"
+
+#: check-language-paid-actions.php
+msgid ""
+"Set the quantity directly in each checkout item. The total updates "
+"immediately."
+msgstr ""
+"購入手続きの各項目で数量を直接設定してください。合計はすぐに更新されます。"
+
+#: check-language-paid-actions.php
+msgid "SANDBOX CHECKOUT"
+msgstr "サンドボックスの購入手続き"
+
+#: check-language-paid-actions.php
+msgid "Sign in to test buying credits"
+msgstr "ログインしてクレジット購入をテスト"
+
+#: check-language-paid-actions.php
+msgid ""
+"Sign in to continue the sandbox checkout. You can test buying credits and "
+"participating in this gallery without a real payment."
+msgstr ""
+"サンドボックスでの購入手続きを続けるにはログインしてください。実際に支払うこと"
+"なく、クレジットの購入とギャラリーへの参加をテストできます。"
+
+#: check-language-paid-actions.php
+msgid "Sign in to buy credits"
+msgstr "ログインしてクレジットを購入"
+
+#: check-language-paid-actions.php
+msgid ""
+"You need an account to buy credits and participate in this gallery. Continue "
+"with Google or receive a six-digit PIN by email."
+msgstr ""
+"クレジットを購入してこのギャラリーに参加するにはアカウントが必要です。Google "
+"で続行するか、6桁の PIN をメールで受け取ってください。"
+
+#: check-language-paid-actions.php
+msgid ""
+"You need an account to buy credits and participate in this gallery. Receive a "
+"six-digit PIN by email."
+msgstr ""
+"クレジットを購入してこのギャラリーに参加するにはアカウントが必要です。6桁の "
+"PIN をメールで受け取れます。"
+
+#: check-language-paid-actions.php
+msgid "Email address"
+msgstr "メールアドレス"
+
+#: check-language-paid-actions.php
+msgid "Email me a PIN"
+msgstr "PIN をメールで受け取る"
+
+#: check-language-paid-actions.php
+msgid "Six-digit PIN"
+msgstr "6桁の PIN"
+
+#: check-language-paid-actions.php
+msgid "PIN digit {number}"
+msgstr "PIN の{number}桁目"
+
+#: check-language-paid-actions.php
+msgid "Send a new PIN"
+msgstr "新しい PIN を送信"
+
+#: check-language-paid-actions.php
+msgid "Send a new PIN in {seconds}s"
+msgstr "{seconds}秒後に新しい PIN を送信"
+
+#: check-language-paid-actions.php
+msgid "PIN confirmed. Preparing your checkout…"
+msgstr "PIN を確認しました。購入手続きを準備中…"
+
+#: check-language-paid-actions.php
+msgid "Sign-in successful. Reloading the gallery…"
+msgstr "ログインしました。ギャラリーを再読み込み中…"
+
+#: check-language-paid-actions.php
+msgid "The sign-in form could not be loaded."
+msgstr "ログインフォームを読み込めませんでした。"
+
+#: check-language-paid-actions.php
+msgid "Google sign-in is currently unavailable. Please use email instead."
+msgstr ""
+"Google でのログインは現在利用できません。代わりにメールを使用してください。"
+
+#: check-language-paid-actions.php
+msgid "PIN CONFIRMED"
+msgstr "PIN 確認済み"
+
+#: check-language-paid-actions.php
+msgid "Sign-in successful"
+msgstr "ログインしました"
+
+#: check-language-paid-actions.php
+msgid "Continue to buy credits"
+msgstr "クレジットの購入に進む"
+
+#: check-language-paid-actions.php
+msgid "Please wait {seconds} {secondsLabel} before requesting another PIN."
+msgstr "次の PIN をリクエストするまで{seconds}{secondsLabel}お待ちください。"
+
+#: check-language-paid-actions.php
+msgid "second"
+msgstr "秒"
+
+#: check-language-paid-actions.php
+msgid "seconds"
+msgstr "秒"
+
+#: check-language-paid-actions.php
+msgid "Too many PINs were requested. Please try again later."
+msgstr ""
+"PIN のリクエスト回数が多すぎます。しばらくしてからもう一度お試しください。"
+
+#: check-language-paid-actions.php
+msgid "The PIN could not be sent."
+msgstr "PIN を送信できませんでした。"
+
+#: check-language-paid-actions.php
+msgid "Enter a valid email address."
+msgstr "有効なメールアドレスを入力してください。"
+
+#: check-language-paid-actions.php
+msgid "The PIN is invalid or expired."
+msgstr "PIN が無効か、有効期限が切れています。"
+
+#: check-language-paid-actions.php
+msgid "Too many attempts. Request a new PIN."
+msgstr "試行回数が多すぎます。新しい PIN をリクエストしてください。"
+
+#: check-language-paid-actions.php
+msgid "The PIN is incorrect."
+msgstr "PIN が正しくありません。"
+
+#: check-language-paid-actions.php
+msgid "Enter all six PIN digits."
+msgstr "PIN を6桁すべて入力してください。"
+
+#: check-language-paid-actions.php
+msgid "A new PIN could not be sent."
+msgstr "新しい PIN を送信できませんでした。"
+
+#: check-language-paid-actions.php
+msgid "The PIN request is no longer available."
+msgstr "PIN のリクエストは利用できなくなりました。"
+
+#: check-language-paid-actions.php
+msgid "SANDBOX PAYMENT"
+msgstr "サンドボックスの支払い"
+
+#: check-language-paid-actions.php
+msgid "SECURE PAYMENT"
+msgstr "安全な支払い"
+
+#: check-language-paid-actions.php
+msgid "Finalizing your sandbox credits"
+msgstr "サンドボックスのクレジットを確定中"
+
+#: check-language-paid-actions.php
+msgid "Finalizing your credits"
+msgstr "クレジットを確定中"
+
+#: check-language-paid-actions.php
+msgid ""
+"Your test payment was approved. We are adding your credits now. You will "
+"return to the gallery automatically."
+msgstr ""
+"テストの支払いが承認されました。現在、クレジットを追加しています。自動的にギャ"
+"ラリーに戻ります。"
+
+#: check-language-paid-actions.php
+msgid ""
+"Your payment was approved. We are adding your credits now. You will return to "
+"the gallery automatically."
+msgstr ""
+"支払いが承認されました。現在、クレジットを追加しています。自動的にギャラリーに"
+"戻ります。"
+
+#: check-language-paid-actions.php
+msgid ""
+"Your test payment was approved. We are securely adding your credits now. You "
+"will return to the gallery automatically."
+msgstr ""
+"テストの支払いが承認されました。現在、安全にクレジットを追加しています。自動的"
+"にギャラリーに戻ります。"
+
+#: check-language-paid-actions.php
+msgid ""
+"Your payment was approved. We are securely adding your credits now. You will "
+"return to the gallery automatically."
+msgstr ""
+"支払いが承認されました。現在、安全にクレジットを追加しています。自動的にギャラ"
+"リーに戻ります。"
+
+#: check-language-paid-actions.php
+msgid "Do not start another payment while this payment is being finalized."
+msgstr "この支払いの確定処理中は、新たな支払いを開始しないでください。"
+
+#: check-language-paid-actions.php
+msgid "Try finalizing again"
+msgstr "確定処理を再試行"
+
+#: check-language-paid-actions.php
+msgid "Your credits are ready"
+msgstr "クレジットを利用できます"
+
+#: check-language-paid-actions.php
+msgid "Your credits were added successfully. Returning to the gallery now."
+msgstr "クレジットを追加しました。ギャラリーに戻ります。"
+
+#: check-language-paid-actions.php
+msgid "PAYMENT NEEDS ATTENTION"
+msgstr "支払いの確認が必要です"
+
+#: check-language-paid-actions.php
+msgid "We could not finish adding your credits"
+msgstr "クレジットの追加を完了できませんでした"
+
+#: check-language-paid-actions.php
+msgid ""
+"The payment could not be finalized automatically. You can safely try "
+"finalizing this same payment again."
+msgstr ""
+"支払いを自動的に確定できませんでした。同じ支払いの確定処理を安全に再試行できま"
+"す。"
+
+#: check-language-paid-actions.php
+msgid "Your credit selection changed. Please review it and try again."
+msgstr ""
+"選択したクレジットが変更されました。内容を確認して、もう一度お試しください。"
+
+#: check-language-paid-actions.php
+msgid "The requested gallery is not available."
+msgstr "指定されたギャラリーは利用できません。"
+
+#: check-language-paid-actions.php
+msgid "Paid actions are not available for this gallery."
+msgstr "このギャラリーでは有料操作を利用できません。"
+
+#: check-language-paid-actions.php
+msgid "The private payment preview is invalid or expired."
+msgstr "非公開の支払いプレビューが無効か、有効期限が切れています。"
+
+#: check-language-paid-actions.php
+msgid ""
+"This private preview session has ended. Open \"Try it now\" again from the "
+"gallery settings."
+msgstr ""
+"この非公開プレビューセッションは終了しました。ギャラリー設定から「今すぐ試す」"
+"をもう一度開いてください。"
+
+#: check-language-paid-actions.php
+msgid "Activate pay for {type} before adding its test credits."
+msgstr "テスト用クレジットを追加する前に、{type}の有料化を有効化してください。"
+
+#: check-language-paid-actions.php
+msgid "Test credits are being updated. Please try again."
+msgstr "テスト用クレジットを更新中です。もう一度お試しください。"
+
+#: check-language-paid-actions.php
+msgid "Demo credits could not be added."
+msgstr "デモ用クレジットを追加できませんでした。"
+
+#: check-language-paid-actions.php
+msgid "Preview actions are being reset. Please try again."
+msgstr "プレビュー操作をリセット中です。もう一度お試しください。"
+
+#: check-language-paid-actions.php
+msgid "Demo credits could not be reserved."
+msgstr "デモ用クレジットを確保できませんでした。"
+
+#: check-language-paid-actions.php
+msgid "Not enough demo credits are available."
+msgstr "利用できるデモ用クレジットが不足しています。"
+
+#: check-language-paid-actions.php
+msgid "Purchasing credits for this action is temporarily unavailable."
+msgstr "この操作のクレジット購入は一時的に利用できません。"
+
+#: check-language-paid-actions.php
+msgid "Sign in to purchase and use gallery credits."
+msgstr "ギャラリーのクレジットを購入して使用するにはログインしてください。"
+
+#: check-language-paid-actions.php
+msgid "Invalid credit reservation."
+msgstr "クレジットの確保が無効です。"
+
+#: check-language-paid-actions.php
+msgid "This paid action is temporarily unavailable."
+msgstr "この有料操作は一時的に利用できません。"
+
+#: check-language-paid-actions.php
+msgid "This action does not require paid credits."
+msgstr "この操作には有料クレジットは不要です。"
+
+#: check-language-paid-actions.php
+msgid "Credits are being updated. Please try again."
+msgstr "クレジットを更新中です。もう一度お試しください。"
+
+#: check-language-paid-actions.php
+msgid "Credits could not be reserved."
+msgstr "クレジットを確保できませんでした。"
+
+#: check-language-paid-actions.php
+msgid "Not enough credits are available."
+msgstr "利用できるクレジットが不足しています。"
+
+#: check-language-paid-actions.php
+msgid ""
+"This sandbox test link is invalid, expired or already belongs to another test "
+"user."
+msgstr ""
+"このサンドボックスのテストリンクは無効、有効期限切れ、または別のテストユーザー"
+"に割り当て済みです。"
+
+#: check-language-paid-actions.php
+msgid "A preview action is still running. Please try the reset again."
+msgstr "プレビュー操作がまだ実行中です。リセットをもう一度お試しください。"
+
+#: check-language-paid-actions.php
+msgid "Some preview uploads could not be removed. Run the reset again."
+msgstr ""
+"プレビュー用のアップロードの一部を削除できませんでした。リセットを再実行してく"
+"ださい。"
+
+#: check-language-paid-actions.php
+msgid "Preview actions were reset and their demo credits were restored."
+msgstr "プレビュー操作をリセットし、デモ用クレジットを復元しました。"
+
+#: check-language-paid-actions.php
+msgid "A six-digit PIN was sent to your email address."
+msgstr "6桁の PIN をメールアドレスに送信しました。"
+
+#: check-language-paid-actions.php
+msgid "A new six-digit PIN was sent to your email address."
+msgstr "新しい6桁の PIN をメールアドレスに送信しました。"
+
+#: check-language-paid-actions.php
+msgid "The private payment preview is busy. Please try again."
+msgstr "非公開の支払いプレビューは処理中です。もう一度お試しください。"
+
+#: check-language-paid-actions.php
+msgid "The test actions could not be reset."
+msgstr "テスト操作をリセットできませんでした。"
+
+#: check-language-paid-actions.php
+msgid "The saved test actions were reset."
+msgstr "保存済みのテスト操作をリセットしました。"
+
+#: check-language-paid-actions.php
+msgid "The test credits could not be added."
+msgstr "テスト用クレジットを追加できませんでした。"
+
+#: check-language-paid-actions.php
+msgid "Resetting…"
+msgstr "リセット中…"
+
+#: check-language-paid-actions.php
+msgid "The code could not be sent."
+msgstr "コードを送信できませんでした。"
+
+#: check-language-paid-actions.php
+msgid "The code is invalid."
+msgstr "コードが無効です。"
+
+#: check-language-paid-actions.php
+msgid "Gallery {number}"
+msgstr "ギャラリー{number}"
+
+#: check-language-paid-actions.php
+msgid "Purchase a credit to continue."
+msgstr "続行するにはクレジットを購入してください。"
+
+#: check-language-general.php
+msgid "Send new PIN in {seconds}s"
+msgstr "{seconds}秒後に新しい PIN を送信"
+
+#: check-language-general.php
+msgid "The account confirmation could not be prepared."
+msgstr "アカウントの確認を準備できませんでした。"
+
+#: check-language-general.php
+msgid "No registered user was found for this email address."
+msgstr "このメールアドレスで登録されたユーザーが見つかりませんでした。"
+
+#: check-language-general.php
+msgid "The user account could not be found."
+msgstr "ユーザーアカウントが見つかりませんでした。"
+
+#: check-language-general.php
+msgid "PIN data was not found. Please contact the administrator."
+msgstr "PIN のデータが見つかりませんでした。管理者にお問い合わせください。"
+
+#: check-language-general.php
+msgid "The user account could not be created. Please contact the administrator."
+msgstr ""
+"ユーザーアカウントを作成できませんでした。管理者にお問い合わせください。"
+
+#: check-language-general.php
+msgid ""
+"The user could not be signed in after the PIN check. Please contact the "
+"administrator."
+msgstr "PIN の確認後にログインできませんでした。管理者にお問い合わせください。"
+
+#: check-language-general.php
+msgid "The PIN could not be confirmed. Please contact the administrator."
+msgstr "PIN を確認できませんでした。管理者にお問い合わせください。"
+
+#: check-language-paid-actions.php
+msgid "Checkout could not be started."
+msgstr "購入手続きを開始できませんでした。"
+
+#: check-language-paid-actions.php
+msgid "Processing…"
+msgstr "処理中…"
+
+#: check-language-paid-actions.php
+msgid "Processing payment"
+msgstr "支払い処理中"
+
+#: check-language-paid-actions.php
+msgid ""
+"You may be redirected to complete the payment. You will return automatically."
+msgstr ""
+"支払いを完了するためにリダイレクトされる場合があります。その後、自動的に戻りま"
+"す。"
+
+#: check-language-paid-actions.php
+msgid ""
+"This browser could not access the saved checkout data. Return to the gallery "
+"and contact the site owner before making another payment."
+msgstr ""
+"このブラウザーから保存された購入手続きデータにアクセスできませんでした。再度支"
+"払う前に、ギャラリーに戻ってサイト所有者にお問い合わせください。"
+
+#: check-language-paid-actions.php
+msgid ""
+"The saved checkout data could not be opened. You can safely try finalizing "
+"this same payment again."
+msgstr ""
+"保存された購入手続きデータを開けませんでした。同じ支払いの確定処理を安全に再試"
+"行できます。"
+
+#: check-language-paid-actions.php
+msgid ""
+"Another browser tab is currently using the saved checkout data. Close the "
+"other tab and try finalizing this same payment again."
+msgstr ""
+"別のブラウザータブが保存された購入手続きデータを使用中です。そのタブを閉じて、"
+"同じ支払いの確定処理を再試行してください。"
+
+#: check-language-paid-actions.php
+msgid ""
+"The saved checkout data could not be read. You can safely try finalizing this "
+"same payment again."
+msgstr ""
+"保存された購入手続きデータを読み取れませんでした。同じ支払いの確定処理を安全に"
+"再試行できます。"
+
+#: check-language-paid-actions.php
+msgid ""
+"Your test payment was approved. We are creating the gallery order and adding "
+"your credits now. You will return to the gallery automatically."
+msgstr ""
+"テストの支払いが承認されました。現在、ギャラリーの注文を作成してクレジットを追"
+"加しています。自動的にギャラリーに戻ります。"
+
+#: check-language-paid-actions.php
+msgid ""
+"Your payment was approved. We are creating the gallery order and adding your "
+"credits now. You will return to the gallery automatically."
+msgstr ""
+"支払いが承認されました。現在、ギャラリーの注文を作成してクレジットを追加してい"
+"ます。自動的にギャラリーに戻ります。"
+
+#: check-language-paid-actions.php
+msgid ""
+"The saved checkout data was not found in this browser. Return to the gallery "
+"and contact the site owner before making another payment."
+msgstr ""
+"このブラウザーに保存された購入手続きデータが見つかりませんでした。再度支払う前"
+"に、ギャラリーに戻ってサイト所有者にお問い合わせください。"
+
+#: check-language-paid-actions.php
+msgid ""
+"Payment processing could not be started. You can safely try finalizing this "
+"same payment again."
+msgstr ""
+"支払い処理を開始できませんでした。同じ支払いの確定処理を安全に再試行できます。"
+
+#: check-language-paid-actions.php
+msgid "uploads"
+msgstr "アップロード"
+
+#: check-language-paid-actions.php
+msgid "votes"
+msgstr "投票"
+
+#: check-language-paid-actions.php
+msgid "comments"
+msgstr "コメント"
+
+#: check-language-paid-actions.php
+msgid "Your upload credits"
+msgstr "自分のアップロード用クレジット"
+
+#: check-language-paid-actions.php
+msgid "One credit is used for each submitted entry."
+msgstr "応募作品を送信するたびにクレジットを1つ使用します。"
+
+#: check-language-paid-actions.php
+msgid "UPLOAD CREDITS"
+msgstr "アップロード用クレジット"
+
+#: check-language-paid-actions.php
+msgid "UPLOAD ACCESS"
+msgstr "アップロードの利用"
+
+#: check-language-paid-actions.php
+msgid "Checking upload credits"
+msgstr "アップロード用クレジットを確認中"
+
+#: check-language-paid-actions.php
+msgid "Please wait while your upload credits are checked."
+msgstr "アップロード用クレジットを確認しています。しばらくお待ちください。"
+
+#: check-language-paid-actions.php
+msgid "Sign in to upload"
+msgstr "ログインしてアップロード"
+
+#: check-language-paid-actions.php
+msgid "Sign in to buy upload credits and submit an entry to this gallery."
+msgstr ""
+"アップロード用クレジットを購入してこのギャラリーに応募するにはログインしてくだ"
+"さい。"
+
+#: check-language-paid-actions.php
+msgid "Sign in to continue"
+msgstr "ログインして続行"
+
+#: check-language-paid-actions.php
+msgid "Upload credits temporarily unavailable"
+msgstr "アップロード用クレジットは一時的に利用できません"
+
+#: check-language-paid-actions.php
+msgid "Your upload credits could not be checked. Please try again."
+msgstr ""
+"アップロード用クレジットを確認できませんでした。もう一度お試しください。"
+
+#: check-language-paid-actions.php
+msgid "More upload credits required"
+msgstr "アップロード用クレジットが不足しています"
+
+#: check-language-paid-actions.php
+msgid ""
+"This selection needs {required} upload credits. You currently have "
+"{available}."
+msgstr ""
+"この選択にはアップロード用クレジットが{required}必要です。現在の残高は"
+"{available}です。"
+
+#: check-language-ecommerce.php
+msgid "The payment was not completed. Please try again."
+msgstr "支払いが完了しませんでした。もう一度お試しください。"
+
+#: check-language-ecommerce.php
+msgid "Payment canceled. You can try again."
+msgstr "支払いをキャンセルしました。もう一度お試しいただけます。"
+
+#: check-language-general.php:140
+msgid "Register / Sign in"
+msgstr "登録 / ログイン"
+
+#: check-language-general.php:142
+msgid "Your images. Your gallery."
+msgstr "自分の画像を、自分のギャラリーに。"
+
+#: check-language-general.php:144
+msgid ""
+"Continue with Google or a code sent to your email. New here? Your account is "
+"created when you sign in."
+msgstr ""
+"Google またはメールで届くコードで続行できます。初めての方はログイン時にアカウ"
+"ントを作成します。"
+
+#: check-language-general.php:146
+msgid ""
+"Sign in with a code sent to your email. New here? Confirm your email to "
+"create your account."
+msgstr ""
+"メールで届くコードでログインできます。初めての方はメールアドレスを確認してアカ"
+"ウントを作成してください。"
+
+#: check-language-general.php:142
+msgid "All images"
+msgstr "すべての画像"
+
+#: check-language-general.php:144
+msgid "My images"
+msgstr "自分の画像"
+
+#: check-language-general.php:146
+msgid "Join and show your own images."
+msgstr "参加して自分の画像を公開しましょう。"
+
+#: check-language-general.php:148
+msgid "Show your first image"
+msgstr "最初の画像を公開しましょう"
+
+#: check-language-general.php:150
+msgid "Your uploads will appear here."
+msgstr "アップロードした作品がここに表示されます。"
+
+#: check-language-general.php:146
+msgid "Not published"
+msgstr "未公開"
+
+#: check-language.php
+msgid "Delete"
+msgstr "削除"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "Entry actions"
+msgstr "応募作品の操作"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "Replace image"
+msgstr "画像を差し替え"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "Choose the image to replace."
+msgstr "差し替える画像を選択してください。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "Replace"
+msgstr "差し替え"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "Replacing…"
+msgstr "差し替え中…"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "This entry will need approval again after replacement."
+msgstr "差し替え後、この応募作品には再承認が必要になります。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "Image replaced."
+msgstr "画像を差し替えました。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "Image replacement is not allowed."
+msgstr "画像の差し替えは許可されていません。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "Entries offered for sale cannot be changed here."
+msgstr "販売中の応募作品はここでは変更できません。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "This entry already has votes. Its images cannot be replaced."
+msgstr ""
+"この応募作品にはすでに投票があります。画像を差し替えることはできません。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "The time allowed for replacing this image has ended."
+msgstr "この画像を差し替えられる期間は終了しました。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "The upload period is closed."
+msgstr "アップロード期間は終了しました。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "This entry has changed. Reload it and try again."
+msgstr ""
+"この応募作品は変更されています。再読み込みして、もう一度お試しください。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "The image does not meet the gallery upload requirements."
+msgstr "この画像はギャラリーのアップロード要件を満たしていません。"
+
+#: functions/frontend/cg-member-entry-actions.php
+msgid "Delete this entry and all its files?"
+msgstr "この応募作品とすべてのファイルを削除しますか ?"
+
+#: functions/frontend/render/cg1l-render-frontend-elements.php
+msgid "Share this image"
+msgstr "この画像を共有"
+
+#: functions/frontend/render/cg1l-render-frontend-elements.php
+msgid "Take a look at this image"
+msgstr "この画像をご覧ください"
+
+#: functions/frontend/render/cg1l-render-frontend-elements.php
+msgid "Copy link"
+msgstr "リンクをコピー"
+
+#: functions/frontend/render/cg1l-render-frontend-elements.php
+msgid "More apps…"
+msgstr "その他のアプリ…"
+
+#: functions/frontend/render/cg1l-render-frontend-elements.php
+msgid "Link copied"
+msgstr "リンクをコピーしました"
+
+#: functions/frontend/render/cg1l-render-frontend-elements.php
+msgid "Copy this link:"
+msgstr "このリンクをコピー:"
+
+#: functions/frontend/render/cg1l-render-frontend-elements.php
+msgid "Sharing is unavailable. You can copy the link instead."
+msgstr "共有機能は利用できません。代わりにリンクをコピーできます。"
+
+#: functions/frontend/render/cg1l-render-frontend-elements.php
+msgid "File actions"
+msgstr "ファイルの操作"
+
+#: functions/frontend/cg-member-profile.php
+msgid "My profile"
+msgstr "自分のプロフィール"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Additional information"
+msgstr "追加情報"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Display name"
+msgstr "表示名"
+
+#: functions/frontend/cg-member-profile.php
+msgid "This name is displayed across this website."
+msgstr "この名前はサイト全体に表示されます。"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Choose profile image"
+msgstr "プロフィール画像を選択"
+
+#: functions/frontend/cg-member-profile.php
+msgid "JPG, PNG or GIF. Maximum {size} MB."
+msgstr "JPG、PNG、GIF。最大{size} MB。"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Save profile"
+msgstr "プロフィールを保存"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Save information"
+msgstr "情報を保存"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Profile saved."
+msgstr "プロフィールを保存しました。"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Information saved."
+msgstr "情報を保存しました。"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Please enter a display name."
+msgstr "表示名を入力してください。"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Please complete the required fields."
+msgstr "必須項目をすべて入力してください。"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Please choose a valid option."
+msgstr "有効な選択肢を選んでください。"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Your profile has changed. Close and reopen it before saving."
+msgstr "プロフィールが変更されています。保存する前に閉じて開き直してください。"
+
+#: functions/frontend/cg-member-profile.php
+msgid "Discard unsaved profile changes?"
+msgstr "未保存のプロフィールの変更を破棄しますか ?"
+
+#: functions/frontend/cg-member-profile.php
+msgid "The profile image could not be saved."
+msgstr "プロフィール画像を保存できませんでした。"
+
+#: functions/frontend/cg-member-profile.php
+msgid "You cannot edit these profile fields."
+msgstr "これらのプロフィール項目を編集する権限がありません。"
+
+#: check-language-general.php
+msgid "Share this entry"
+msgstr "この応募作品を共有"
+
+#: check-language-general.php
+msgid "My entries"
+msgstr "自分の応募作品"
+
+#: check-language-general.php
+msgid "All entries"
+msgstr "すべての応募作品"
+
+#: check-language-general.php
+msgid "Your entries. Your gallery."
+msgstr "自分の応募作品。自分のギャラリー。"
+
+#: check-language-general.php
+msgid "Join and show your own entries."
+msgstr "参加して自分の作品を公開しましょう。"
+
+#: check-language-general.php
+msgid "Show your first entry"
+msgstr "最初の応募作品を公開"
+
+#: check-language-general.php
+msgid "Take a look at this entry"
+msgstr "この応募作品をご覧ください"
+
+#: check-language-general.php
+msgid "Gallery view"
+msgstr "ギャラリー表示"
+
+#: check-language-general.php
+msgid "Please try again."
+msgstr "もう一度お試しください。"
+
+#: check-language-general.php
+msgid "The connection failed. Please try again."
+msgstr "接続に失敗しました。もう一度お試しください。"
+
+#: check-language-general.php
+msgid "Please reload the page and try again."
+msgstr "ページを再読み込みして、もう一度お試しください。"
+
+#: check-language-general.php
+msgid "This gallery is not available."
+msgstr "このギャラリーは利用できません。"
+
+#: check-language-general.php
+msgid "Please allow cookies to sign in."
+msgstr "ログインするには Cookie を許可してください。"
+
+#: check-language-general.php
+msgid "Please sign in."
+msgstr "ログインしてください。"
+
+#: check-language-general.php
+msgid "Check your email for your code."
+msgstr "メールでコードをご確認ください。"
+
+#: check-language-general.php
+msgid "Please wait {seconds} seconds before requesting another code."
+msgstr "コードを再度リクエストするまで{seconds}秒お待ちください。"
+
+#: check-language-general.php
+msgid "Loading…"
+msgstr "読み込み中…"
+
+#: check-language-general.php
+msgid "Saved"
+msgstr "保存済み"
+
+#: check-language-general.php
+msgid "Visible on your public profile"
+msgstr "公開プロフィールに表示"
+
+#: check-language-general.php
+msgid "View profile"
+msgstr "プロフィールを表示"
+
+#: check-language-general.php
+msgid "View profile of {name}"
+msgstr "{name} のプロフィールを表示"
+
+#: check-language-general.php
+msgid "Entry owner"
+msgstr "応募作品の所有者"
+
+#: check-language-general.php
+msgid "Participants"
+msgstr "参加者"
+
+#: check-language-general.php
+msgid "Back to participants"
+msgstr "参加者一覧に戻る"
+
+#: check-language-general.php
+msgid "Search names and profile information"
+msgstr "名前とプロフィール情報を検索"
+
+#: check-language-general.php
+msgid "Name A–Z"
+msgstr "名前 A〜Z"
+
+#: check-language-general.php
+msgid "Name Z–A"
+msgstr "名前 Z〜A"
+
+#: check-language-general.php
+msgid "No participants found."
+msgstr "参加者が見つかりませんでした。"
+
+#: check-language-general.php
+msgid ""
+"No participants with a profile yet. Published entries with a profile will "
+"appear here."
+msgstr ""
+"プロフィールのある参加者はまだいません。プロフィールのある公開済みの応募作品が"
+"ここに表示されます。"
+
+#: check-language-general.php
+msgid "This profile is no longer available in this gallery."
+msgstr "このプロフィールはこのギャラリーでは利用できなくなりました。"
+
+#: check-language-general.php
+msgid "1 entry"
+msgstr "応募作品1件"
+
+#: check-language-general.php
+msgid "%s entries"
+msgstr "応募作品%s件"
+
+#: check-language-general.php
+msgid "Rating average"
+msgstr "評価の平均"
+
+#: check-language-general.php
+msgid "Rating sum"
+msgstr "評価の合計"
+
+#: check-language-general.php
+msgid "Gallery"
+msgstr "ギャラリー"
+
+#: check-language-general.php
+msgid "Galleries"
+msgstr "ギャラリー"
+
+#: check-language-general.php
+msgid "Entries"
+msgstr "応募作品"
+
+#: check-language-general.php
+msgid "Discover galleries"
+msgstr "ギャラリーを探す"
+
+#: check-language-general.php
+msgid "Explore the gallery"
+msgstr "ギャラリーを見る"
+
+#: check-language-general.php
+msgid "Explore galleries and their entries."
+msgstr "ギャラリーと応募作品をご覧ください。"
+
+#: check-language-general.php
+msgid "Explore the entries in this gallery."
+msgstr "このギャラリーの応募作品をご覧ください。"
+
+#: check-language-general.php
+msgid "This participant in this gallery"
+msgstr "このギャラリーのこの参加者"
+
+#: check-language-general.php
+msgid "Replace file"
+msgstr "ファイルを差し替え"
+
+#: check-language-general.php
+msgid "Choose the file to replace."
+msgstr "差し替えるファイルを選択してください。"
+
+#: check-language-general.php
+msgid "Replaced"
+msgstr "差し替え済み"
+
+#: check-language-general.php
+msgid "File replaced."
+msgstr "ファイルを差し替えました。"
+
+#: check-language-general.php
+msgid "The preview could not be refreshed."
+msgstr "プレビューを更新できませんでした。"
+
+#: check-language-general.php
+msgid "The file does not meet the gallery upload requirements."
+msgstr "このファイルはギャラリーのアップロード要件を満たしていません。"
+
+#: check-language-general.php
+msgid "The PDF preview could not be created. Please try again."
+msgstr "PDF プレビューを作成できませんでした。もう一度お試しください。"
+
+#: check-language-general.php
+msgid "Too many replacement attempts. Please try again later."
+msgstr ""
+"差し替えの試行回数が多すぎます。しばらくしてからもう一度お試しください。"
+
+#: check-language-general.php
+msgid ""
+"Your replacement storage limit has been reached. Please contact the gallery "
+"administrator."
+msgstr ""
+"差し替え用のストレージの上限に達しました。ギャラリー管理者にお問い合わせくださ"
+"い。"
+
+#: functions/frontend/cg-upload-jobs.php
+msgid "Continuing image processing…"
+msgstr "画像処理を続行中…"
+
+#: functions/frontend/cg-upload-jobs.php
+msgid "Check status"
+msgstr "状況を確認"
+
+#: check-language-general.php
+msgid "Upload completed."
+msgstr "アップロードが完了しました。"
+
+#: check-language-general.php
+msgid "Refresh"
+msgstr "更新"
+
+#: check-language.php
+msgid ""
+"Slow down, you are too fast. Please wait a moment before sending another "
+"comment."
+msgstr "操作が速すぎます。次のコメントを送信するまで少しお待ちください。"
+
+#: check-language-general.php
+msgid "Your public profile"
+msgstr "自分の公開プロフィール"
+
+#: check-language-general.php
+msgid "Public profile"
+msgstr "公開プロフィール"
+
+#: check-language-general.php
+msgid "View public profile"
+msgstr "公開プロフィールを表示"
+
+#: functions/frontend/cg-participants.php check-language-general.php
+msgid "Votes descend"
+msgstr "得票数の降順"
+
+#: functions/frontend/cg-participants.php check-language-general.php
+msgid "Votes ascend"
+msgstr "得票数の昇順"
+
+#: check-language-general.php:208
+msgid "Please use a display name instead of an email address."
+msgstr "メールアドレスではなく表示名を使用してください。"
+
+#: check-language-general.php
+msgid "Member area"
+msgstr "会員エリア"
+
+#: check-language-general.php
+msgid "Overview"
+msgstr "概要"
+
+#: check-language-general.php
+msgid "Messages"
+msgstr "メッセージ"
+
+#: check-language-general.php
+msgid "Friends"
+msgstr "友達"
+
+#: check-language-general.php
+msgid "Latest entries"
+msgstr "最新の応募作品"
+
+#: check-language-general.php
+msgid "Back"
+msgstr "戻る"
+
+#: check-language-general.php
+msgid "Back to friends"
+msgstr "友達に戻る"
+
+#: check-language-general.php
+msgid "Back to overview"
+msgstr "概要に戻る"
+
+#: check-language-general.php
+msgid "Back to received requests"
+msgstr "受信したリクエストに戻る"
+
+#: check-language-general.php
+msgid "Load more"
+msgstr "さらに読み込む"
+
+#: check-language-general.php
+msgid "Contact"
+msgstr "連絡先"
+
+#: check-language-general.php
+msgid "Message"
+msgstr "メッセージ"
+
+#: check-language-general.php
+msgid "Send message"
+msgstr "メッセージを送信"
+
+#: check-language-general.php
+msgid "Write a message…"
+msgstr "メッセージを入力…"
+
+#: check-language-general.php
+msgid "Up to 5,000 characters"
+msgstr "最大5,000文字"
+
+#: check-language-general.php
+msgid "Earlier messages"
+msgstr "以前のメッセージ"
+
+#: check-language-general.php
+msgid "Your conversations"
+msgstr "自分の会話"
+
+#: check-language-general.php
+msgid "You"
+msgstr "自分"
+
+#: check-language-general.php
+msgid "Sending…"
+msgstr "送信中…"
+
+#: check-language-general.php
+msgid "Saving…"
+msgstr "保存中…"
+
+#: check-language-general.php
+msgid "No messages yet. Open a participant’s profile to start a conversation."
+msgstr ""
+"メッセージはまだありません。参加者のプロフィールを開いて会話を始めてください。"
+
+#: check-language-general.php
+msgid "Discard your unsent message?"
+msgstr "未送信のメッセージを破棄しますか ?"
+
+#: check-language-general.php
+msgid "{count} new messages and requests"
+msgstr "新しいメッセージとリクエスト{count}件"
+
+#: check-language-general.php
+msgid "Add friend"
+msgstr "友達を追加"
+
+#: check-language-general.php
+msgid "Add friend - {name}"
+msgstr "友達を追加 - {name}"
+
+#: check-language-general.php
+msgid "Remove friend"
+msgstr "友達を削除"
+
+#: check-language-general.php
+msgid "Remove friend - {name}"
+msgstr "友達を削除 - {name}"
+
+#: check-language-general.php
+msgid "Remove this friend?"
+msgstr "この友達を削除しますか ?"
+
+#: check-language-general.php
+msgid "Remove this friend - {name}?"
+msgstr "{name} を友達から削除しますか ?"
+
+#: check-language-general.php
+msgid "Accept request"
+msgstr "リクエストを承認"
+
+#: check-language-general.php
+msgid "Decline"
+msgstr "拒否"
+
+#: check-language-general.php
+msgid "Cancel request"
+msgstr "リクエストをキャンセル"
+
+#: check-language-general.php
+msgid "Received requests"
+msgstr "受信したリクエスト"
+
+#: check-language-general.php
+msgid "Sent requests"
+msgstr "送信したリクエスト"
+
+#: check-language-general.php
+msgid "Blocked"
+msgstr "ブロック済み"
+
+#: check-language-general.php
+msgid "Unblock"
+msgstr "ブロックを解除"
+
+#: check-language-general.php
+msgid "Block"
+msgstr "ブロック"
+
+#: check-language-general.php
+msgid "Review request"
+msgstr "リクエストを確認"
+
+#: check-language-general.php
+msgid "Request sent"
+msgstr "リクエスト送信済み"
+
+#: check-language-general.php
+msgid "Friend request sent."
+msgstr "友達リクエストを送信しました。"
+
+#: check-language-general.php
+msgid "Friend request received."
+msgstr "友達リクエストを受信しました。"
+
+#: check-language-general.php
+msgid ""
+"Block this member? This stops messages and requests and ends your friendship."
+msgstr ""
+"この会員をブロックしますか ? メッセージとリクエストを停止し、友達関係を解除し"
+"ます。"
+
+#: check-language-general.php
+msgid ""
+"Block this member? This stops messages and requests and ends your friendship. "
+"Public entries remain visible."
+msgstr ""
+"この会員をブロックしますか ? メッセージとリクエストを停止し、友達関係を解除し"
+"ます。公開中の応募作品は引き続き表示されます。"
+
+#: check-language-general.php
+msgid ""
+"Unblock this member? This allows messages and friend requests again. Your "
+"previous friendship will not be restored."
+msgstr ""
+"この会員のブロックを解除しますか ? メッセージと友達リクエストを再び受信できる"
+"ようになります。以前の友達関係は復元されません。"
+
+#: check-language-general.php
+msgid "No accessible entries yet."
+msgstr "アクセスできる応募作品はまだありません。"
+
+#: check-language-general.php
+msgid "No accessible galleries yet."
+msgstr "アクセスできるギャラリーはまだありません。"
+
+#: check-language-general.php
+msgid "No friends yet."
+msgstr "友達はまだいません。"
+
+#: check-language-general.php
+msgid "No friends yet. Send a request from a participant’s profile."
+msgstr ""
+"友達はまだいません。参加者のプロフィールからリクエストを送信してください。"
+
+#: check-language-general.php
+msgid "No participants with a profile yet."
+msgstr "プロフィールのある参加者はまだいません。"
+
+#: check-language-general.php
+msgid "Nothing here yet."
+msgstr "まだ何もありません。"
+
+#: check-language-general.php
+msgid "Account unavailable"
+msgstr "アカウントを利用できません"
+
+#: check-language-general.php
+msgid "Enter a message of 1 to 5,000 characters."
+msgstr "1〜5,000文字のメッセージを入力してください。"
+
+#: check-language-general.php
+msgid "Invalid page."
+msgstr "無効なページです。"
+
+#: check-language-general.php
+msgid "Messaging is unavailable for this contact."
+msgstr "この相手にはメッセージを送信できません。"
+
+#: check-language-general.php
+msgid "Please reopen the conversation and try again."
+msgstr "会話を開き直して、もう一度お試しください。"
+
+#: check-language-general.php
+msgid "Please sign in to view friends."
+msgstr "友達を表示するにはログインしてください。"
+
+#: check-language-general.php
+msgid "Please wait before sending more messages."
+msgstr "次のメッセージを送信するまでしばらくお待ちください。"
+
+#: check-language-general.php
+msgid "Please wait before sending more requests."
+msgstr "次のリクエストを送信するまでしばらくお待ちください。"
+
+#: check-language-general.php
+msgid "The entry could not be loaded. Please try again."
+msgstr "応募作品を読み込めませんでした。もう一度お試しください。"
+
+#: check-language-general.php
+msgid "The member area is not available."
+msgstr "会員エリアは利用できません。"
+
+#: check-language-general.php
+msgid "The message could not be saved. Please try again."
+msgstr "メッセージを保存できませんでした。もう一度お試しください。"
+
+#: check-language-general.php
+msgid "This action is not available."
+msgstr "この操作は利用できません。"
+
+#: check-language-general.php
+msgid "This entry is no longer available."
+msgstr "この応募作品は利用できなくなりました。"
+
+#: check-language-general.php
+msgid "This member is no longer available."
+msgstr "この会員は利用できなくなりました。"
+
+#: check-language-general.php
+msgid "This participant list is no longer available."
+msgstr "この参加者一覧は利用できなくなりました。"
+
+#: check-language-general.php
+msgid "This request has already been used."
+msgstr "このリクエストはすでに使用済みです。"
+
+#: check-language-general.php
+msgid "The PIN request is being processed. Please try again."
+msgstr "PIN のリクエストを処理中です。もう一度お試しください。"
+
+#: check-language-general.php
+msgid "Gallery entries"
+msgstr "ギャラリーの応募作品"
+
+#: check-language-general.php
+msgid "View gallery entries"
+msgstr "ギャラリーの応募作品を表示"
+
+#: check-language-general.php
+msgid "View gallery entries: {name}"
+msgstr "ギャラリーの応募作品を表示: {name}"
+
+#: check-language-general.php
+msgid "Browse entries"
+msgstr "応募作品を探す"
+
+#: check-language-general.php
+msgid "Entry"
+msgstr "応募作品"
+
+#: check-language-general.php
+msgid "{entries} by {name}"
+msgstr "{name} の{entries}"
+
+#: check-language-general.php
+msgid "Paid actions are available on the entry page."
+msgstr "有料操作は応募作品のページで利用できます。"
+
+#: check-language-general.php
+msgid "Open entry page"
+msgstr "応募作品のページを開く"
+
+#: check-language-general.php
+msgid "Open entry page in a new tab"
+msgstr "応募作品のページを新しいタブで開く"
+
+#: check-language-general.php
+msgid "Maximum resolution"
+msgstr "最大解像度"
+
+#: check-language-general.php
+msgid "Please allow cookies and reload the page to be able to vote."
+msgstr "投票するには Cookie を許可してページを再読み込みしてください。"
+
+#: check-language-general.php
+msgid "Your vote could not be saved. Please try again."
+msgstr "投票を保存できませんでした。もう一度お試しください。"
+
+#: check-language-general.php
+msgid "Vote and linked comment could not be removed."
+msgstr "投票と関連するコメントを削除できませんでした。"
+
+#: check-language-general.php
+msgid ""
+"An administrator has disabled your ability to send messages and friend "
+"requests."
+msgstr "管理者がメッセージと友達リクエストの送信を無効化しました。"
+
+#: check-language.php
+msgid "Ratings and comments"
+msgstr "評価とコメント"
+
+#: check-language-ecommerce.php
+msgid "Settings path"
+msgstr "設定の場所"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Free"
+msgstr "無料"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Get for free"
+msgstr "無料で入手"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Order now"
+msgstr "今すぐ注文"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Place free order"
+msgstr "無料で注文"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Placing order…"
+msgstr "注文中…"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "The order could not be completed. Please try again."
+msgstr "注文を完了できませんでした。もう一度お試しください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid ""
+"Enter a valid email address and complete the required fields and agreements."
+msgstr ""
+"有効なメールアドレスを入力し、必須項目と同意事項をすべて確認してください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid ""
+"The order was created, but its confirmation could not be saved. Please "
+"contact the site administrator."
+msgstr ""
+"注文を作成しましたが、確認情報を保存できませんでした。サイト管理者にお問い合わ"
+"せください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Your cart is empty."
+msgstr "カートは空です。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Please reload the checkout."
+msgstr "購入手続きを再読み込みしてください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Please reload the gallery before ordering."
+msgstr "注文する前にギャラリーを再読み込みしてください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "This product is no longer available."
+msgstr "この商品は利用できなくなりました。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "The cart has changed. Please reload the checkout."
+msgstr "カートの内容が変わりました。購入手続きを再読み込みしてください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "This product has not been offered for free."
+msgstr "この商品は無料で提供されていません。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Please sign in before ordering."
+msgstr "注文する前にログインしてください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "The order summary page is not configured."
+msgstr "注文概要ページが設定されていません。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "The order confirmation email is not configured."
+msgstr "注文確認メールが設定されていません。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Please enable cookies and reload the checkout."
+msgstr "Cookie を有効化して購入手続きを再読み込みしてください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Please reopen the checkout."
+msgstr "購入手続きを開き直してください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Your order is being processed. Please wait."
+msgstr "注文を処理しています。しばらくお待ちください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid ""
+"This order is already being processed. Please check your order confirmation "
+"before trying again."
+msgstr "この注文はすでに処理中です。再試行する前に注文確認をご確認ください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Please accept the checkout agreements."
+msgstr "購入手続きの同意事項に同意してください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Complete the shipping address."
+msgstr "配送先住所をすべて入力してください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Select an allowed shipping country."
+msgstr "配送可能な国を選択してください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Select a shipping state."
+msgstr "配送先の州を選択してください。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid ""
+"Sandbox checkout is available only to administrators or through a valid Paid "
+"Actions sandbox link."
+msgstr ""
+"サンドボックスでの購入手続きは、管理者または有効な有料操作のサンドボックスリン"
+"クを利用する場合にのみ利用できます。"
+
+#: functions/ecommerce/general/cg-ecommerce-free-translations.php
+msgid "Available in test mode. Live purchases require PRO."
+msgstr "テストモードで利用できます。実際の購入には PRO が必要です。"
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr ""
+"選択したファイルの合計サイズが大きすぎます。一度にアップロードする写真の枚数を"
+"減らしてください。"
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr ""
+"接続に失敗しました。もう一度アップロードする前に、ギャラリーをご確認ください。"
+
+#: functions/general/registry/cg-pin-auth-service.php:401
+msgid "Please sign in with your existing account."
+msgstr "既存のアカウントでログインしてください。"
+
+#: functions/general/registry/cg-registration-agreements.php:77
+msgid "Create your account"
+msgstr "アカウントを作成"
+
+#: functions/general/registry/cg-registration-agreements.php:77
+msgid "Review the following agreements before creating your account."
+msgstr "アカウントを作成する前に、以下の規約をご確認ください。"
+
+#: functions/general/registry/cg-registration-agreements.php:83
+msgid "Create account"
+msgstr "アカウントを作成"
+
+#: functions/general/registry/cg-registration-agreements.php:201
+msgid "The user account could not be created."
+msgstr "アカウントを作成できませんでした。"
+
+#: functions/general/registry/cg-registration-agreements.php:209
+msgid "The registration could not be saved. Please try again."
+msgstr "登録内容を保存できませんでした。もう一度お試しください。"
+
+#: functions/general/registry/cg-registration-agreements.php:232
+msgid "Your registration has expired. Please sign in again."
+msgstr "登録手続きの有効期限が切れました。もう一度ログインしてください。"
+
+#: functions/general/registry/cg-registration-agreements.php:232
+msgid "Please sign in again."
+msgstr "もう一度ログインしてください。"
+
+#: check-language-general.php:180
+msgid "Delete this entry and all its images?"
+msgstr "この応募作品とすべての画像を削除しますか ?"

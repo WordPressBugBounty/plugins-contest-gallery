@@ -204,7 +204,21 @@ function cg_upload_job_prepare(){
 	$existing = cg_upload_job_read($id);
 	if($existing){if($existing['owner']!==$owner || $existing['expires']<time()){throw new Exception('This upload session has expired.');} return $existing;}
 	// A fallback is a pre-transfer decision, never a retry of an existing job.
-	if(!cg_upload_job_storage_ready(false) || !cg_upload_job_multiple_locks_available()){return array('transport'=>'classic');}
+	$classic = !cg_upload_job_storage_ready(false) || !cg_upload_job_multiple_locks_available();
+	if($mode==='gallery' && isset($_POST['classicBytes'],$_POST['receiveBytesWithoutCredentials'],$_POST['bulkPostLimit'])
+		&& is_numeric($_POST['classicBytes']) && is_numeric($_POST['receiveBytesWithoutCredentials']) && is_numeric($_POST['bulkPostLimit'])){
+		$limit = wp_convert_hr_to_bytes(ini_get('post_max_size'));
+		// The rendered form and the AJAX endpoint may have different PHP limits.
+		$formLimit = (float)$_POST['bulkPostLimit'];
+		if($formLimit>0 && ($limit<=0 || $formLimit<$limit)){$limit=$formLimit;}
+		$bytes = (float)$_POST['classicBytes'];
+		if(!$classic){
+			$token = cg_upload_job_token(array('id'=>$id,'owner'=>$owner));
+			$bytes = (float)$_POST['receiveBytesWithoutCredentials']+strlen($id)+strlen($token);
+		}
+		if($limit>0 && $bytes>$limit){return array('transport'=>'too_large');}
+	}
+	if($classic){return array('transport'=>'classic');}
 	// A short common admission lock protects both owner counts and IP quotas.
 	// No per-job lock is nested: older MySQL supports only one named lock per connection.
 	$lock=cg_security_state_lock('upload-prepare','site');
@@ -620,7 +634,7 @@ function cg_upload_job_ajax(){
 	try{
 		if($op==='prepare'){
 			$job=cg_upload_job_prepare();
-			if(isset($job['transport']) && $job['transport']==='classic'){wp_send_json_success($job);}
+			if(isset($job['transport'])){wp_send_json_success($job);}
 		}
 		else{
 			$job=cg_upload_job_read($id); cg_upload_job_assert_authorized($job); $authorized=true;
@@ -706,7 +720,9 @@ add_action('wp_ajax_nopriv_cg_upload_job','cg_upload_job_ajax');
 if(!function_exists('cg_upload_job_strings')){
 function cg_upload_job_strings(){
 	$strings=array();
-	foreach(array('Processing…','Continuing image processing…','Check status','Upload completed.','Refresh','Please try again.','The connection failed. Please try again.') as $text){$strings[$text]=cg_member_t($text);}
+	foreach(array('Processing…','Continuing image processing…','Check status','Upload completed.','Refresh','Please try again.','The connection failed. Please try again.',
+		'This batch is too large. Please upload fewer photos at once.',
+		'The connection failed. Please check the gallery before uploading again.') as $text){$strings[$text]=cg_member_t($text);}
 	return $strings;
 }
 }

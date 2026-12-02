@@ -818,7 +818,7 @@ if($isAjaxCall){
 
         if(!empty($getEntriesMail)){
 		echo "<div class='cg_send_mail'>";
-            echo "<input type='hidden' value='$getEntriesMail' class='cg_email_to_send' >";
+            echo "<input type='hidden' value='".esc_attr($getEntriesMail)."' class='cg_email_to_send' >";
             echo "<div class='cg_send_mail_item'>";
                 echo "<div  class='cg_send_custom_mail $cgProFalse'>";
                     echo "Send custom mail";
@@ -1118,12 +1118,12 @@ if($isAjaxCall){
 			echo "<input type='hidden' class='cg_wp_post_name' value='".esc_attr($post_name_to_show)."'>";
 			echo "<input type='hidden' class='cg_wp_post_content' value='".esc_attr($post_description_to_show)."'>";
 			if($WpUserId>=1 AND !empty($allWpUsersByIdArray[$WpUserId])){
-				echo "<input type='hidden' class='cg_wp_user_login' value='".$allWpUsersByIdArray[$WpUserId]['user_login']."'>";
-				echo "<input type='hidden' class='cg_wp_user_nicename' value='".$allWpUsersByIdArray[$WpUserId]['user_nicename']."'>";
-				echo "<input type='hidden' class='cg_wp_user_email' value='".$allWpUsersByIdArray[$WpUserId]['user_email']."'>";
-				echo "<input type='hidden' class='cg_wp_user_display_name' value='".$allWpUsersByIdArray[$WpUserId]['display_name']."'>";
-				echo "<input type='hidden' class='cg_wp_user_display_name' value='".$allWpUsersByIdArray[$WpUserId]['display_name']."'>";
-				echo "<input type='hidden' class='cg_wp_user_id' value='$WpUserId'>";
+				echo "<input type='hidden' class='cg_wp_user_login' value='".esc_attr($allWpUsersByIdArray[$WpUserId]['user_login'])."'>";
+				echo "<input type='hidden' class='cg_wp_user_nicename' value='".esc_attr($allWpUsersByIdArray[$WpUserId]['user_nicename'])."'>";
+				echo "<input type='hidden' class='cg_wp_user_email' value='".esc_attr($allWpUsersByIdArray[$WpUserId]['user_email'])."'>";
+				echo "<input type='hidden' class='cg_wp_user_display_name' value='".esc_attr($allWpUsersByIdArray[$WpUserId]['display_name'])."'>";
+				echo "<input type='hidden' class='cg_wp_user_display_name' value='".esc_attr($allWpUsersByIdArray[$WpUserId]['display_name'])."'>";
+				echo "<input type='hidden' class='cg_wp_user_id' value='".absint($WpUserId)."'>";
 			}
 			echo "<input type='hidden' class='cg_image_id' value='$id'>";
 		}
@@ -1390,8 +1390,8 @@ if($isAjaxCall){
 
 				echo "<div class='cg_backend_info_user_link_container'>";
 				echo $cgAddedByGoogleUser;
-				echo "<span class='cg_added_by'>Added by (username)</span><a class=\"cg_image_action_href cg_load_backend_link\"  title='".$allWpUsersByIdArray[$WpUserId]['user_email']."'  href='?page=".cg_get_version()."/index.php&users_management=true&option_id=$GalleryID&wp_user_id=".$allWpUsersByIdArray[$WpUserId]['ID']."'>
-<div class=\"cg_image_action_span cg_for_id_wp_username_by_search_sort cg_added_by_username\" >".$allWpUsersByIdArray[$WpUserId]['user_login']."</div></a>";
+				echo "<span class='cg_added_by'>Added by (username)</span><a class=\"cg_image_action_href cg_load_backend_link\"  title='".esc_attr($allWpUsersByIdArray[$WpUserId]['user_email'])."'  href='?page=".cg_get_version()."/index.php&users_management=true&option_id=$GalleryID&wp_user_id=".absint($allWpUsersByIdArray[$WpUserId]['ID'])."'>
+<div class=\"cg_image_action_span cg_for_id_wp_username_by_search_sort cg_added_by_username\" >".esc_html($allWpUsersByIdArray[$WpUserId]['user_login'])."</div></a>";
 
 				if(in_array($WpUserId,$wpUsersIdsWithNotConfirmedMailArray)){
 					echo "<div class='cg_mail_not_confirmed' >Mail not confirmed</div>";
@@ -2148,7 +2148,7 @@ if($isAjaxCall){
 
 						echo "<div>";
 						    echo cg1l_sanitize_method($formvalue.$registeredUserMail).":<br/>";
-						    echo "<input type='text' value='$getEntriesMail' class='email cg_short_text cg_input_by_search_sort_$formFieldId'  maxlength='1000' $mailReadonly >";
+						    echo "<input type='text' value='".esc_attr($getEntriesMail)."' class='email cg_short_text cg_input_by_search_sort_$formFieldId'  maxlength='1000' $mailReadonly >";
 						echo "</div>";
 
 						$fieldtype='';
@@ -2228,7 +2228,7 @@ if($isAjaxCall){
 			}
 
 			if(!empty($getEntriesMail) && $Informed!=1){// if informed then cg_email has not to be send!
-				echo "<input type='hidden' value='$getEntriesMail' name='cg_email[$id]'  class='email-clone cg_input_vars_count' >";
+				echo "<input type='hidden' value='".esc_attr($getEntriesMail)."' name='cg_email[$id]'  class='email-clone cg_input_vars_count' >";
 				echo "<input type='hidden' value='".esc_attr($NamePic)."' name='cg_image_name[$id]'  class='cg_input_vars_count'  >";
 			}
 

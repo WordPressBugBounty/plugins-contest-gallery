@@ -3103,3 +3103,11 @@ msgstr "Sandbox-kassen er bare tilgjengelig for administratorer eller via en gyl
 #: functions/ecommerce/general/cg-ecommerce-free-translations.php
 msgid "Available in test mode. Live purchases require PRO."
 msgstr "Tilgjengelig i testmodus. Virkelige kjøp krever PRO."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr "De valgte filene er for store til sammen. Last opp færre bilder om gangen."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr "Tilkoblingen mislyktes. Sjekk galleriet før du laster opp bilder på nytt."

@@ -3208,3 +3208,11 @@ msgstr "Testovacia pokladňa je dostupná iba správcom alebo cez platný testov
 #: functions/ecommerce/general/cg-ecommerce-free-translations.php
 msgid "Available in test mode. Live purchases require PRO."
 msgstr "Dostupné v testovacom režime. Skutočné nákupy vyžadujú PRO."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr "Celková veľkosť vybraných súborov je príliš veľká. Nahrajte menej fotografií naraz."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr "Spojenie zlyhalo. Pred opätovným nahraním fotografií skontrolujte galériu."

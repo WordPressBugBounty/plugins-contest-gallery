@@ -3197,3 +3197,11 @@ msgstr "只有管理員或持有有效 Paid Actions 沙盒連結的使用者才�
 #: functions/ecommerce/general/cg-ecommerce-free-translations.php
 msgid "Available in test mode. Live purchases require PRO."
 msgstr "可在測試模式使用。正式購買需要 PRO。"
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr "所選檔案的總大小超過上限。請減少每次上載的相片數量。"
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr "連線失敗。再次上載相片前，請先查看相簿。"

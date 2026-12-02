@@ -25,11 +25,20 @@ if(!function_exists('cg_move_to_another_gallery_container')){
 					echo '<p id="cgMoveAssignFields">Assign fields to gallery <span id="cgMoveToAnotherGalleryId"></span> fields</p>';
 					echo '<div  id="cgMoveToAnotherGalleryCompare"></div>';
 
-			echo '<div id="cg_in_gallery_id_to_move_go_checkbox_container" class="cg_hover_effect   cg_disabled_background_color_e0e0e0" ><input type="checkbox" id="cg_in_gallery_id_to_move_go_checkbox" style="margin-top: unset;margin-right: 5px;"><label for="cg_in_gallery_id_to_move_go_checkbox" >Open gallery to which moved</label>
-</div>';
+		echo '<label id="cg_in_gallery_id_to_move_go_checkbox_container" class="cg_disabled_background_color_e0e0e0" for="cg_in_gallery_id_to_move_go_checkbox">
+            <input type="checkbox" id="cg_in_gallery_id_to_move_go_checkbox">
+            Open gallery to which moved
+        </label>';
 
-        echo '<div  id="cgMoveToAnotherGallerySubmitContainer">
-            <div  id="cgMoveToAnotherGallerySubmit" class="cg_backend_button_gallery_action cg_disabled_background_color_e0e0e0" style="margin-left: auto; margin-right: auto;">Move to selected gallery</div>
+        echo '<div id="cgMoveToAnotherGallerySubmitContainer">
+            <div id="cgMoveFieldWarning" role="note">
+                <span class="dashicons dashicons-warning" aria-hidden="true"></span>
+                <div>
+                    <strong>Before moving this entry</strong>
+                    <p>Match each field you want to keep. <b>Values in unmatched fields will be permanently deleted.</b> Select a category in the destination gallery if you want the entry to have one.</p>
+                </div>
+            </div>
+            <div id="cgMoveToAnotherGallerySubmit" aria-describedby="cgMoveFieldWarning" class="cg_backend_button_gallery_action cg_disabled_background_color_e0e0e0" style="margin-left: auto; margin-right: auto;">Move to selected gallery</div>
         </div>';
 
 		echo "</div>";

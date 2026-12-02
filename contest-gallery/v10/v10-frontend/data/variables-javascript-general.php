@@ -24,6 +24,7 @@ $variablesGeneral['localeLang'] = get_locale();
 $variablesGeneral['isSsl'] = is_ssl();
 $variablesGeneral['php_upload_max_filesize'] = contest_gal1ery_return_mega_byte(ini_get('upload_max_filesize'));
 $variablesGeneral['php_post_max_size'] = contest_gal1ery_return_mega_byte(ini_get('post_max_size'));
+$variablesGeneral['php_post_max_size_bytes'] = wp_convert_hr_to_bytes(ini_get('post_max_size'));
 $variablesGeneral['adminUrl'] = admin_url('admin-ajax.php');
 $variablesGeneral['currentUrl'] = $currentUrl;
 $variablesGeneral['currentPageNumber'] = cgl_get_current_page_number();

@@ -300,6 +300,29 @@ echo <<<HEREDOC
          <div class='cg_view_options_row'>
                 <div class='cg_view_option cg_view_option_full_width cg_border_top_none' >
                     <div class='cg_view_option_title'>
+                        <p>$language_MaximumAmountOfUploadsLeftForYou$cgShortcodeCopy<span class="cg-info-icon">info</span><span class="cg-info-container"><strong>"Uploads per user" option</strong><br>Frontend result example:<br>$language_MaximumAmountOfUploadsLeftForYou: 3</span></p>
+                    </div>
+                    <div class='cg_view_option_input'>
+                        <input type="text" name="translations[$l_MaximumAmountOfUploadsLeftForYou]" maxlength="100" value="$translations[$l_MaximumAmountOfUploadsLeftForYou]">
+                    </div>
+                </div>
+        </div>
+HEREDOC;
+$cgUploadErrorLabels = array(
+    'This batch is too large. Please upload fewer photos at once.' => __('This batch is too large. Please upload fewer photos at once.', 'contest-gallery'),
+    'The connection failed. Please check the gallery before uploading again.' => __('The connection failed. Please check the gallery before uploading again.', 'contest-gallery')
+);
+foreach ($cgUploadErrorLabels as $cgUploadKey => $cgUploadLabel) {
+    $cgUploadValue = isset($translations[$cgUploadKey]) ? $translations[$cgUploadKey] : '';
+    echo '<div class="cg_view_options_row"><div class="cg_view_option cg_view_option_full_width cg_border_top_none">
+        <div class="cg_view_option_title"><p>'.esc_html($cgUploadLabel).$cgShortcodeCopy.'</p></div>
+        <div class="cg_view_option_input"><input type="text" name="translations[general]['.esc_attr($cgUploadKey).']" maxlength="250" value="'.$cgUploadValue.'"></div>
+    </div></div>';
+}
+echo <<<HEREDOC
+         <div class='cg_view_options_row'>
+                <div class='cg_view_option cg_view_option_full_width cg_border_top_none' >
+                    <div class='cg_view_option_title'>
                         <p>$language_YouHaveAlreadyUploadedForCategory$cgShortcodeCopy<span class="cg-info-icon">info</span><span class="cg-info-container"><strong>"Uploads per user" option</strong><br>Frontend result example:<br>$language_YouHaveAlreadyUploadedForCategory: 3</span></p>
                     </div>
                     <div class='cg_view_option_input'>

@@ -2040,6 +2040,10 @@ if(!$isManipulated){
         $GLOBALS['cgUploadJobFinalized'] = true;
     }
 
+    if(!empty($_POST['cg_from_gallery_form_ajax_upload_or_contact']) && !empty($cgCreatedEntryIds)){
+        echo '<input type="hidden" data-cg-uploaded-count="'.count(array_filter($cgCreatedEntryIds)).'">';
+    }
+
     // Forward confirmation text after upload
     if(empty($_POST['cg_is_in_gallery_form'])){
         $contest_gal1ery_options_input = $wpdb->prefix . "contest_gal1ery_options_input";

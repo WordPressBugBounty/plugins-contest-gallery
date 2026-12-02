@@ -3224,3 +3224,11 @@ msgstr "सैंडबॉक्स चेकआउट केवल प्रश
 #: functions/ecommerce/general/cg-ecommerce-free-translations.php
 msgid "Available in test mode. Live purchases require PRO."
 msgstr "परीक्षण मोड में उपलब्ध है। वास्तविक खरीदारी के लिए PRO चाहिए।"
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr "चुनी गई फ़ाइलों का कुल आकार बहुत बड़ा है। कृपया एक बार में कम फ़ोटो अपलोड करें।"
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr "कनेक्शन विफल हुआ। कृपया दोबारा फ़ोटो अपलोड करने से पहले गैलरी देख लें।"

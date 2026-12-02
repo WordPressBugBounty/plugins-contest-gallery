@@ -3229,3 +3229,11 @@ msgstr "Der Sandbox-Checkout ist nur für Administratoren oder über einen gült
 #: functions/ecommerce/general/cg-ecommerce-free-translations.php
 msgid "Available in test mode. Live purchases require PRO."
 msgstr "Im Testmodus verfügbar. Echte Käufe erfordern PRO."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "This batch is too large. Please upload fewer photos at once."
+msgstr "Die ausgewählten Dateien sind zusammen zu groß. Bitte lade weniger Fotos auf einmal hoch."
+
+#: v10/v10-admin/options/views-content/translations-options/translations-upload-registry.php
+msgid "The connection failed. Please check the gallery before uploading again."
+msgstr "Die Verbindung ist fehlgeschlagen. Bitte prüfe die Galerie, bevor du erneut Fotos hochlädst."
